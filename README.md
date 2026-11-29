@@ -12,10 +12,12 @@ Does an AI memory system remember when something was said, not just what?
 
 ## Results from other systems
 
-No outside results yet. If you run the test on your memory system, [open a results issue](../../issues/new?template=submit-results.yml) with your raw answer file. We re-score it with the same scorer and add it here, with your system name and version, whatever the score.
+Outside teams ran the test on their own systems and sent their raw answers. Both are first runs. If you run the test on your memory system, [open a results issue](../../issues/new?template=submit-results.yml) with your raw answer file. We re-score it with the same scorer and add it here, with your system name and version, whatever the score.
 
 | System | Version | Overall | Date said | Corrected facts | Submitted by | Re-scored |
 |---|---|---:|---:|---:|---|---|
+| Korely (self-hosted) | 1.0.36 | 331/360 | 30/30 | 60/60 | [verdana86, #1](../../issues/1) | yes, matches |
+| SAWM & Basira Liquid Memory (production API) | 2026-11-28 | 339/360 | 30/30 | 60/60 | [ulookme, #4](../../issues/4) | yes, matches |
 | *(yours here)* | | | | | | |
 
 Results in this table are self-run by each submitter on their own setup. They are not comparable to each other as a ranking.
