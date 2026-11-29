@@ -1,0 +1,14 @@
+{
+  "title": "AI Memory Date Test: Remembering When — a preregistered test of dates in AI memory systems",
+  "upload_type": "dataset",
+  "description": "<p>The AI Memory Date Test checks whether an AI memory system remembers <em>when</em> something was said, not just what. It contains 360 questions over 15 synthetic customers (corrections, dates, order, day intervals, counting and unanswerable questions), preregistrations, raw model answers, scorers and a drop-in adapter for testing any memory system.</p><p>This archive includes the technical report <em>Remembering When: A Preregistered Test of Dates in AI Memory Systems</em> (paper/remembering-when-v1.pdf).</p><p>Created and maintained by belcore (Terracore). https://belcore.xyz</p>",
+  "creators": [
+    {"name": "Yu, Evelyn", "affiliation": "belcore (Terracore)"}
+  ],
+  "keywords": ["AI memory", "LLM agents", "benchmark", "temporal reasoning", "long-term memory", "evaluation", "preregistration"],
+  "license": "MIT",
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "https://github.com/terracore-kr/ai-memory-date-test", "relation": "isSupplementTo", "resource_type": "software"}
+  ]
+}
