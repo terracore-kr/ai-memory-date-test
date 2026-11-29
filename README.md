@@ -1,5 +1,7 @@
 # AI Memory Date Test
 
+**Created and maintained by [belcore](https://belcore.xyz) (Terracore).** Paper: [Remembering When: A Preregistered Test of Dates in AI Memory Systems](paper/remembering-when-v1.pdf) (technical report v1, November 2026). If you use this test, please [cite it](#citation).
+
 Does an AI memory system remember when something was said, not just what?
 
 15 synthetic customers, 360 questions covering corrections, dates, order, counting, and questions with no answer. Predictions were recorded before each corresponding run, including the ones that turned out wrong. Raw model answers and scoring code let you re-score the results or run the same questions on your own memory system.
@@ -118,5 +120,22 @@ The portable memory scorer reproduces answer scores and answer-based predictions
 - **Changes that take effect later.** "Family drivers only, starting next month": does the system answer the old value before that date and the new value after it?
 
 Each new test gets its preregistration posted here before it runs.
+
+## Citation
+
+If you use the AI Memory Date Test, please cite:
+
+```bibtex
+@techreport{yu2026rememberingwhen,
+  title       = {Remembering When: A Preregistered Test of Dates in AI Memory Systems},
+  author      = {Yu, Evelyn},
+  institution = {belcore (Terracore)},
+  year        = {2026},
+  month       = nov,
+  type        = {Technical report},
+  number      = {v1},
+  url         = {https://github.com/terracore-kr/ai-memory-date-test}
+}
+```
 
 MIT licensed. See [LICENSE](LICENSE).
