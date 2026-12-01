@@ -56,3 +56,30 @@ These are LLM-generated synthetic English conversations. Some filler turns conta
 Belcore Research (Terracore). *The Evidence Was at Rank 500: A Preregistered Diagnosis of AI Memory over Three-Year Customer Histories*. Zenodo. [10.5281/zenodo.24699845](https://doi.org/10.5281/zenodo.24699845).
 
 Dataset files, reference outputs, and reference scores are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code is licensed under the MIT License in `LICENSE-CODE`. Attribute Belcore Research (Terracore) and cite the paper for reuse of the data. See `LICENSE-DATA` for the scope. Verify the shipped files from the package root with `shasum -a 256 -c CHECKSUMS.txt`.
+
+## Check your retrieval ranks offline
+
+Export one function from a local CommonJS module. It receives the question and
+customer conversation and returns a ranked array of unique turn IDs, best
+first. The search function receives no reference answers or evidence labels.
+A locally stored ranking is enough:
+
+```js
+const rankings = require('./my-rankings.json');
+module.exports = ({ qid }) => rankings[qid];
+```
+
+Run `node rank-check.cjs practice ./my-adapter.cjs ./rank-report.json`.
+The checker itself makes no network calls. Supply the full ranking to measure
+the median and identify misses below rank 160. An omitted turn is reported as
+unranked. For an evidence group with alternative turns, the best rank counts.
+The inside fraction is over all evidence groups. Complete recall requires every
+group in a question to be inside the rank cutoff. This rank-only check does not
+apply a token budget or measure answer accuracy.
+
+`reference/r9k-evidence-ranks.json` contains R-9k reference results computed
+offline from saved vectors for practice and fresh-v1. There is no packaged
+full-ranking reference for fresh-v2. E1 is the available alternative retrieval
+baseline.
+
+Want the full report (rank diagnosis, where answers break, what a ranking change would recover)? belcore.xyz/audit
