@@ -1,0 +1,5 @@
+set	condition	correct	total	accuracy	protocol
+practice	R-9k	240	367	65.40%	single run; saved answers included
+practice	E1	263	367	71.66%	single run
+fresh-v2	R-9k	279	398	70.10%	three GPT-4.1 mini runs; question-level majority
+fresh-v1	G	360	396	90.91%	single run; gold evidence only

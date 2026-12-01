@@ -1,0 +1,367 @@
+{"qid":"gen1-q00","answer":"Sacramento"}
+{"qid":"gen1-q01","answer":"Sacramento"}
+{"qid":"gen1-q02","answer":"Marketing specialist at Larkspur Energy"}
+{"qid":"gen1-q03","answer":"Larkspur Energy"}
+{"qid":"gen1-q04","answer":"2018 Volkswagen Jetta"}
+{"qid":"gen1-q05","answer":"2018 Volkswagen Jetta"}
+{"qid":"gen1-q06","answer":"iPhone 13"}
+{"qid":"gen1-q07","answer":"Galaxy A54"}
+{"qid":"gen1-q08","answer":"Cold brew with no sugar"}
+{"qid":"gen1-q09","answer":"Old order"}
+{"qid":"gen1-q10","answer":"Portuguese"}
+{"qid":"gen1-q11","answer":"Portuguese"}
+{"qid":"gen1-q12","answer":"Weekday mornings before work"}
+{"qid":"gen1-q13","answer":"Mondays, Wednesdays, Fridays"}
+{"qid":"gen1-q14","answer":"$520"}
+{"qid":"gen1-q15","answer":"$560"}
+{"qid":"gen1-q16","answer":"Cat named Miso and dog named Tilly."}
+{"qid":"gen1-q17","answer":"At least 15 concerts."}
+{"qid":"gen1-q18","answer":"Mitski concert"}
+{"qid":"gen1-q20","answer":"Demon Copperhead"}
+{"qid":"gen1-q22","answer":"The National"}
+{"qid":"gen1-q23","answer":"At least six weddings."}
+{"qid":"gen1-q24","answer":"Tobias's wedding"}
+{"qid":"gen1-q25","answer":"Six races."}
+{"qid":"gen1-q26","answer":"Harvest Moon trail run"}
+{"qid":"gen1-q27","answer":"At least 10 trips."}
+{"qid":"gen1-q28","answer":"Banff"}
+{"qid":"gen1-q29","answer":"Three courses or classes completed."}
+{"qid":"gen1-q30","answer":"Bike repair workshop"}
+{"qid":"gen1-q31","answer":"10 plants"}
+{"qid":"gen1-q32","answer":"Peace lily"}
+{"qid":"gen1-q34","answer":"Kayak"}
+{"qid":"gen1-q35","answer":"Window seat"}
+{"qid":"gen1-q36","answer":"Ursula K. Le Guin"}
+{"qid":"gen1-q37","answer":"unknown"}
+{"qid":"gen1-q38","answer":"Fujifilm X-T4"}
+{"qid":"gen1-q39","answer":"Mid-century modern"}
+{"qid":"gen1-q40","answer":"By train"}
+{"qid":"gen1-q41","answer":"Dr. Okafor"}
+{"qid":"gen1-q42","answer":"Instrumental jazz"}
+{"qid":"gen1-q43","answer":"Genmaicha tea"}
+{"qid":"gen1-q44","answer":"Saucony"}
+{"qid":"gen02-q00","answer":"Asheville"}
+{"qid":"gen02-q01","answer":"Asheville"}
+{"qid":"gen02-q02","answer":"Analytics manager at Fernhill Media"}
+{"qid":"gen02-q03","answer":"Juniper Freight"}
+{"qid":"gen02-q04","answer":"2017 Toyota Tacoma"}
+{"qid":"gen02-q05","answer":"2018 Volkswagen Jetta"}
+{"qid":"gen02-q06","answer":"OnePlus 11 and Galaxy S23"}
+{"qid":"gen02-q07","answer":"iPhone 11"}
+{"qid":"gen02-q08","answer":"Cold brew with no sugar"}
+{"qid":"gen02-q09","answer":"Cold brew with no sugar"}
+{"qid":"gen02-q10","answer":"Portuguese"}
+{"qid":"gen02-q11","answer":"unknown"}
+{"qid":"gen02-q12","answer":"Mondays, Wednesdays, and Fridays"}
+{"qid":"gen02-q13","answer":"Tuesdays, Thursdays, Saturdays"}
+{"qid":"gen02-q14","answer":"unknown"}
+{"qid":"gen02-q15","answer":"$380"}
+{"qid":"gen02-q16","answer":"Dog named Moose"}
+{"qid":"gen02-q17","answer":"At least 14 concerts."}
+{"qid":"gen02-q18","answer":"Waxahatchee concert"}
+{"qid":"gen02-q19","answer":"14 books"}
+{"qid":"gen02-q20","answer":"Tomorrow, and Tomorrow, and Tomorrow"}
+{"qid":"gen02-q22","answer":"Museum of Contemporary Photography"}
+{"qid":"gen02-q24","answer":"Your cousin Dario's wedding."}
+{"qid":"gen02-q25","answer":"At least four races."}
+{"qid":"gen02-q26","answer":"Bridge to Bridge 12K"}
+{"qid":"gen02-q27","answer":"At least six trips."}
+{"qid":"gen02-q28","answer":"Paris"}
+{"qid":"gen02-q32","answer":"Jade plant"}
+{"qid":"gen02-q35","answer":"Window seat"}
+{"qid":"gen02-q36","answer":"Le Guin"}
+{"qid":"gen02-q37","answer":"unknown"}
+{"qid":"gen02-q38","answer":"Fujifilm X-T4"}
+{"qid":"gen02-q39","answer":"Mid-century modern"}
+{"qid":"gen02-q40","answer":"By train"}
+{"qid":"gen02-q41","answer":"Dr. Okafor"}
+{"qid":"gen02-q42","answer":"Instrumental jazz"}
+{"qid":"gen02-q43","answer":"Genmaicha tea"}
+{"qid":"gen02-q44","answer":"Saucony shoes"}
+{"qid":"gen03-q00","answer":"Denver"}
+{"qid":"gen03-q01","answer":"Denver"}
+{"qid":"gen03-q02","answer":"Project manager at Tidewater Bank"}
+{"qid":"gen03-q03","answer":"Meridian Foods"}
+{"qid":"gen03-q04","answer":"2015 Honda Civic"}
+{"qid":"gen03-q05","answer":"2015 Honda Civic"}
+{"qid":"gen03-q06","answer":"Moto G Power"}
+{"qid":"gen03-q07","answer":"Moto G Power"}
+{"qid":"gen03-q08","answer":"Cold brew with no sugar"}
+{"qid":"gen03-q09","answer":"Old order (before cold brew with no sugar)."}
+{"qid":"gen03-q10","answer":"Italian"}
+{"qid":"gen03-q11","answer":"unknown"}
+{"qid":"gen03-q12","answer":"Tuesdays, Thursdays, and Saturdays"}
+{"qid":"gen03-q13","answer":"Weekday mornings before work"}
+{"qid":"gen03-q14","answer":"$450"}
+{"qid":"gen03-q15","answer":"$560"}
+{"qid":"gen03-q16","answer":"Otis (cat) and Moose (dog)."}
+{"qid":"gen03-q17","answer":"At least six concerts."}
+{"qid":"gen03-q18","answer":"The National concert"}
+{"qid":"gen03-q20","answer":"Cloud Cuckoo Land"}
+{"qid":"gen03-q21","answer":"At least 11 museums."}
+{"qid":"gen03-q22","answer":"Getty Center"}
+{"qid":"gen03-q23","answer":"Seven weddings."}
+{"qid":"gen03-q24","answer":"Your cousin Noor's wedding."}
+{"qid":"gen03-q25","answer":"At least six races."}
+{"qid":"gen03-q26","answer":"Harvest Moon trail run"}
+{"qid":"gen03-q28","answer":"Halifax"}
+{"qid":"gen03-q29","answer":"Two courses or classes (Figma basics and pottery)."}
+{"qid":"gen03-q30","answer":"Public speaking course"}
+{"qid":"gen03-q31","answer":"10 plants"}
+{"qid":"gen03-q32","answer":"Ponytail palm"}
+{"qid":"gen03-q34","answer":"A sewing machine"}
+{"qid":"gen03-q35","answer":"Window seat"}
+{"qid":"gen03-q36","answer":"Ursula K. Le Guin"}
+{"qid":"gen03-q37","answer":"Basil"}
+{"qid":"gen03-q38","answer":"Fujifilm X-T4"}
+{"qid":"gen03-q39","answer":"Neutral-toned furniture with warm wood tones and wooden furniture."}
+{"qid":"gen03-q40","answer":"By train"}
+{"qid":"gen03-q41","answer":"Dr. Okafor"}
+{"qid":"gen03-q42","answer":"Instrumental jazz"}
+{"qid":"gen03-q43","answer":"Genmaicha tea"}
+{"qid":"gen03-q44","answer":"Saucony Ride"}
+{"qid":"gen04-q00","answer":"Providence"}
+{"qid":"gen04-q01","answer":"Providence"}
+{"qid":"gen04-q02","answer":"Analytics manager at Tidewater Bank"}
+{"qid":"gen04-q03","answer":"Oakline Robotics"}
+{"qid":"gen04-q04","answer":"2020 Hyundai Kona"}
+{"qid":"gen04-q05","answer":"2019 Mazda CX-5"}
+{"qid":"gen04-q06","answer":"iPhone 13"}
+{"qid":"gen04-q07","answer":"Moto G Power"}
+{"qid":"gen04-q08","answer":"Black pour-over coffee"}
+{"qid":"gen04-q09","answer":"Old order coffee"}
+{"qid":"gen04-q10","answer":"Swedish"}
+{"qid":"gen04-q11","answer":"Swedish"}
+{"qid":"gen04-q12","answer":"Mondays, Wednesdays, and Fridays"}
+{"qid":"gen04-q13","answer":"Tuesdays, Thursdays, and Saturdays"}
+{"qid":"gen04-q14","answer":"$560"}
+{"qid":"gen04-q15","answer":"$450"}
+{"qid":"gen04-q16","answer":"Cat Mochi and dog Moose"}
+{"qid":"gen04-q17","answer":"Four concerts."}
+{"qid":"gen04-q18","answer":"Vampire Weekend concert"}
+{"qid":"gen04-q20","answer":"A Gentleman in Moscow"}
+{"qid":"gen04-q21","answer":"At least six museums."}
+{"qid":"gen04-q22","answer":"Field Museum"}
+{"qid":"gen04-q23","answer":"Four weddings."}
+{"qid":"gen04-q24","answer":"Leo's wedding"}
+{"qid":"gen04-q25","answer":"Three races."}
+{"qid":"gen04-q26","answer":"Shamrock 10K"}
+{"qid":"gen04-q27","answer":"At least six trips."}
+{"qid":"gen04-q28","answer":"Reykjavik"}
+{"qid":"gen04-q30","answer":"Sourdough workshop"}
+{"qid":"gen04-q32","answer":"Fiddle-leaf fig"}
+{"qid":"gen04-q33","answer":"Two big purchases: a 2020 Hyundai Kona and a kayak."}
+{"qid":"gen04-q34","answer":"unknown"}
+{"qid":"gen04-q35","answer":"Window seat"}
+{"qid":"gen04-q36","answer":"Ursula K. Le Guin"}
+{"qid":"gen04-q37","answer":"Pothos"}
+{"qid":"gen04-q38","answer":"Fujifilm X-T4"}
+{"qid":"gen04-q39","answer":"Mid-century modern"}
+{"qid":"gen04-q40","answer":"By train"}
+{"qid":"gen04-q41","answer":"Dr. Okafor"}
+{"qid":"gen04-q42","answer":"Jazz"}
+{"qid":"gen04-q43","answer":"Genmaicha tea"}
+{"qid":"gen04-q44","answer":"Saucony shoes"}
+{"qid":"gen05-q00","answer":"Richmond"}
+{"qid":"gen05-q01","answer":"Minneapolis"}
+{"qid":"gen05-q02","answer":"Data analyst at Juniper Freight"}
+{"qid":"gen05-q03","answer":"Kestrel Logistics"}
+{"qid":"gen05-q04","answer":"2023 Subaru Outback"}
+{"qid":"gen05-q05","answer":"2022 Subaru Outback"}
+{"qid":"gen05-q06","answer":"Pixel 6"}
+{"qid":"gen05-q07","answer":"iPhone 13"}
+{"qid":"gen05-q08","answer":"Black pour-over coffee"}
+{"qid":"gen05-q09","answer":"Black pour-over coffee"}
+{"qid":"gen05-q10","answer":"Korean"}
+{"qid":"gen05-q11","answer":"Korean"}
+{"qid":"gen05-q12","answer":"Tuesdays, Thursdays, and Saturdays."}
+{"qid":"gen05-q13","answer":"Tuesdays, Thursdays, and Saturdays"}
+{"qid":"gen05-q14","answer":"380"}
+{"qid":"gen05-q15","answer":"$700"}
+{"qid":"gen05-q16","answer":"Cat named Miso and dog named Tilly."}
+{"qid":"gen05-q20","answer":"Piranesi"}
+{"qid":"gen05-q22","answer":"Field Museum"}
+{"qid":"gen05-q24","answer":"Noor's wedding"}
+{"qid":"gen05-q25","answer":"Three races."}
+{"qid":"gen05-q26","answer":"Riverfront 8K"}
+{"qid":"gen05-q28","answer":"Edinburgh"}
+{"qid":"gen05-q30","answer":"SQL window functions course"}
+{"qid":"gen05-q31","answer":"14 plants"}
+{"qid":"gen05-q32","answer":"Monstera"}
+{"qid":"gen05-q34","answer":"No purchase mentioned around February 2024."}
+{"qid":"gen05-q35","answer":"Window seat"}
+{"qid":"gen05-q36","answer":"Le Guin"}
+{"qid":"gen05-q37","answer":"Rosemary"}
+{"qid":"gen05-q38","answer":"Fujifilm X-T4"}
+{"qid":"gen05-q39","answer":"Mid-century furniture"}
+{"qid":"gen05-q40","answer":"By train"}
+{"qid":"gen05-q41","answer":"Dr. Okafor"}
+{"qid":"gen05-q42","answer":"Instrumental jazz"}
+{"qid":"gen05-q43","answer":"Genmaicha"}
+{"qid":"gen05-q44","answer":"Saucony Ride"}
+{"qid":"gen07-q00","answer":"Minneapolis"}
+{"qid":"gen07-q01","answer":"Minneapolis"}
+{"qid":"gen07-q02","answer":"Senior analyst at Meridian Foods"}
+{"qid":"gen07-q03","answer":"Kestrel Logistics"}
+{"qid":"gen07-q04","answer":"2021 Toyota Prius"}
+{"qid":"gen07-q05","answer":"2021 Toyota Prius"}
+{"qid":"gen07-q06","answer":"iPhone 13"}
+{"qid":"gen07-q07","answer":"Pixel 8"}
+{"qid":"gen07-q08","answer":"Black pour-over coffee"}
+{"qid":"gen07-q09","answer":"Cold brew with no sugar"}
+{"qid":"gen07-q10","answer":"Swedish"}
+{"qid":"gen07-q11","answer":"Swedish"}
+{"qid":"gen07-q12","answer":"Tuesdays, Thursdays, and Saturdays"}
+{"qid":"gen07-q13","answer":"Weekday mornings"}
+{"qid":"gen07-q14","answer":"$700"}
+{"qid":"gen07-q15","answer":"$600"}
+{"qid":"gen07-q16","answer":"Dog named Moose"}
+{"qid":"gen07-q18","answer":"Caroline Polachek concert"}
+{"qid":"gen07-q20","answer":"The Midnight Library"}
+{"qid":"gen07-q21","answer":"At least six museums."}
+{"qid":"gen07-q22","answer":"Frist Art Museum"}
+{"qid":"gen07-q23","answer":"At least five weddings."}
+{"qid":"gen07-q24","answer":"Sylvan Esso's concert in July 2024, no wedding attended then mentioned."}
+{"qid":"gen07-q25","answer":"Three races."}
+{"qid":"gen07-q26","answer":"Shamrock 10K"}
+{"qid":"gen07-q27","answer":"At least six trips."}
+{"qid":"gen07-q28","answer":"Edinburgh"}
+{"qid":"gen07-q30","answer":"Public speaking course"}
+{"qid":"gen07-q32","answer":"Monstera"}
+{"qid":"gen07-q33","answer":"unknown"}
+{"qid":"gen07-q34","answer":"Sylvan Esso live concert ticket or experience"}
+{"qid":"gen07-q35","answer":"Window seat"}
+{"qid":"gen07-q36","answer":"unknown"}
+{"qid":"gen07-q37","answer":"rosemary"}
+{"qid":"gen07-q38","answer":"Fujifilm X-T4 and a film camera."}
+{"qid":"gen07-q39","answer":"Mid-century modern"}
+{"qid":"gen07-q40","answer":"Prefer trains over flying."}
+{"qid":"gen07-q41","answer":"Dr. Okafor"}
+{"qid":"gen07-q42","answer":"Instrumental jazz"}
+{"qid":"gen07-q43","answer":"Genmaicha tea"}
+{"qid":"gen07-q44","answer":"Saucony Ride"}
+{"qid":"gen08-q00","answer":"Asheville"}
+{"qid":"gen08-q01","answer":"Asheville"}
+{"qid":"gen08-q02","answer":"Senior analyst at Oakline Robotics"}
+{"qid":"gen08-q03","answer":"Oakline Robotics"}
+{"qid":"gen08-q04","answer":"2021 Toyota Prius"}
+{"qid":"gen08-q05","answer":"2015 Honda Civic"}
+{"qid":"gen08-q06","answer":"Moto G Power"}
+{"qid":"gen08-q07","answer":"Moto G Power"}
+{"qid":"gen08-q08","answer":"Oat-milk lattes"}
+{"qid":"gen08-q09","answer":"Regular lattes"}
+{"qid":"gen08-q10","answer":"German"}
+{"qid":"gen08-q11","answer":"Spanish"}
+{"qid":"gen08-q12","answer":"Weekday mornings before work"}
+{"qid":"gen08-q13","answer":"Tuesdays, Thursdays, Saturdays"}
+{"qid":"gen08-q14","answer":"$600"}
+{"qid":"gen08-q15","answer":"$520 monthly"}
+{"qid":"gen08-q16","answer":"Cat Mochi, dog Rufus"}
+{"qid":"gen08-q17","answer":"At least 15 concerts."}
+{"qid":"gen08-q18","answer":"Hozier concert"}
+{"qid":"gen08-q20","answer":"Circe"}
+{"qid":"gen08-q21","answer":"At least six museums."}
+{"qid":"gen08-q22","answer":"Museum of Contemporary Photography"}
+{"qid":"gen08-q23","answer":"At least four weddings."}
+{"qid":"gen08-q24","answer":"Leo's wedding"}
+{"qid":"gen08-q25","answer":"Three races."}
+{"qid":"gen08-q26","answer":"Bolder Boulder"}
+{"qid":"gen08-q28","answer":"Lisbon"}
+{"qid":"gen08-q29","answer":"Two courses (public speaking and Bayesian statistics)."}
+{"qid":"gen08-q30","answer":"Intro to Bayesian statistics course"}
+{"qid":"gen08-q32","answer":"Snake plant"}
+{"qid":"gen08-q33","answer":"unknown"}
+{"qid":"gen08-q34","answer":"A subscription box."}
+{"qid":"gen08-q35","answer":"Window seat"}
+{"qid":"gen08-q36","answer":"Ursula K. Le Guin"}
+{"qid":"gen08-q37","answer":"sage"}
+{"qid":"gen08-q38","answer":"Fujifilm X-T4"}
+{"qid":"gen08-q39","answer":"Mid-century modern"}
+{"qid":"gen08-q40","answer":"By train"}
+{"qid":"gen08-q41","answer":"Dr. Okafor"}
+{"qid":"gen08-q42","answer":"Instrumental jazz"}
+{"qid":"gen08-q43","answer":"Genmaicha"}
+{"qid":"gen08-q44","answer":"Saucony shoes"}
+{"qid":"gen09-q00","answer":"Madison"}
+{"qid":"gen09-q01","answer":"Minneapolis"}
+{"qid":"gen09-q02","answer":"Senior analyst at Oakline Robotics"}
+{"qid":"gen09-q03","answer":"Larkspur Energy"}
+{"qid":"gen09-q04","answer":"2023 Kia Niro"}
+{"qid":"gen09-q05","answer":"2023 Hyundai Kona"}
+{"qid":"gen09-q06","answer":null}
+{"qid":"gen09-q07","answer":null}
+{"qid":"gen09-q08","answer":null}
+{"qid":"gen09-q09","answer":"Cortados"}
+{"qid":"gen09-q10","answer":"German"}
+{"qid":"gen09-q11","answer":"German"}
+{"qid":"gen09-q12","answer":"Tuesdays, Thursdays, and Saturdays"}
+{"qid":"gen09-q13","answer":"Mondays, Wednesdays, and Fridays"}
+{"qid":"gen09-q14","answer":"$380"}
+{"qid":"gen09-q15","answer":"Unknown"}
+{"qid":"gen09-q16","answer":"Cat named Wren, dog named Pepper, dog named Biscuit"}
+{"qid":"gen09-q18","answer":"Khruangbin concert"}
+{"qid":"gen09-q19","answer":"Seven books"}
+{"qid":"gen09-q20","answer":"Piranesi"}
+{"qid":"gen09-q21","answer":"At least six museums."}
+{"qid":"gen09-q22","answer":"Kirkland Museum"}
+{"qid":"gen09-q23","answer":"Unknown"}
+{"qid":"gen09-q24","answer":"Your cousin Noor's wedding."}
+{"qid":"gen09-q25","answer":"Five races."}
+{"qid":"gen09-q26","answer":"Colfax 10 miler"}
+{"qid":"gen09-q28","answer":"Lisbon"}
+{"qid":"gen09-q30","answer":"Pottery wheel class"}
+{"qid":"gen09-q32","answer":"Bird of paradise"}
+{"qid":"gen09-q33","answer":"unknown"}
+{"qid":"gen09-q34","answer":"unknown"}
+{"qid":"gen09-q35","answer":"Window seat"}
+{"qid":"gen09-q36","answer":"Ursula K. Le Guin"}
+{"qid":"gen09-q37","answer":"Unknown"}
+{"qid":"gen09-q38","answer":"Fujifilm X-T4"}
+{"qid":"gen09-q39","answer":"Mid-century modern"}
+{"qid":"gen09-q40","answer":"By train"}
+{"qid":"gen09-q41","answer":"Okafor"}
+{"qid":"gen09-q42","answer":"Instrumental jazz"}
+{"qid":"gen09-q43","answer":"Genmaicha tea"}
+{"qid":"gen09-q44","answer":"Saucony Ride"}
+{"qid":"gen10-q00","answer":"Portland"}
+{"qid":"gen10-q01","answer":"Portland"}
+{"qid":"gen10-q02","answer":"Analytics manager at Fernhill Media"}
+{"qid":"gen10-q03","answer":"Fernhill Media"}
+{"qid":"gen10-q04","answer":"2022 Subaru Outback"}
+{"qid":"gen10-q05","answer":"2019 Mazda CX-5"}
+{"qid":"gen10-q06","answer":"iPhone 15"}
+{"qid":"gen10-q07","answer":"iPhone 15"}
+{"qid":"gen10-q08","answer":"Oat-milk lattes"}
+{"qid":"gen10-q09","answer":"Coffee subscription"}
+{"qid":"gen10-q10","answer":"Italian"}
+{"qid":"gen10-q11","answer":"Italian"}
+{"qid":"gen10-q12","answer":"Mondays, Wednesdays, and Fridays"}
+{"qid":"gen10-q13","answer":"Mondays, Wednesdays, and Fridays"}
+{"qid":"gen10-q14","answer":"$600"}
+{"qid":"gen10-q15","answer":"$380"}
+{"qid":"gen10-q16","answer":"Cat named Otis, dogs named Biscuit and Banjo"}
+{"qid":"gen10-q17","answer":"9 concerts"}
+{"qid":"gen10-q18","answer":"Field Museum visit in September 2024, no concert mentioned."}
+{"qid":"gen10-q20","answer":"The Fifth Season"}
+{"qid":"gen10-q21","answer":"At least 9 museums."}
+{"qid":"gen10-q22","answer":"Walker Art Center"}
+{"qid":"gen10-q23","answer":"At least four weddings."}
+{"qid":"gen10-q24","answer":"Leo's wedding"}
+{"qid":"gen10-q25","answer":"Two races (Founders Day 5K and Lakefront half marathon)."}
+{"qid":"gen10-q26","answer":"The Fifth Season"}
+{"qid":"gen10-q28","answer":"unknown"}
+{"qid":"gen10-q29","answer":"unknown"}
+{"qid":"gen10-q30","answer":"Journaling course"}
+{"qid":"gen10-q32","answer":"Spider plant"}
+{"qid":"gen10-q33","answer":"Unknown"}
+{"qid":"gen10-q34","answer":"An espresso grinder."}
+{"qid":"gen10-q35","answer":"Window seat"}
+{"qid":"gen10-q36","answer":"Ursula K. Le Guin"}
+{"qid":"gen10-q37","answer":"Fresh herbs (due to forgetting to water them)"}
+{"qid":"gen10-q38","answer":"Fujifilm X-T4"}
+{"qid":"gen10-q39","answer":"Mid-century modern"}
+{"qid":"gen10-q40","answer":"By train"}
+{"qid":"gen10-q41","answer":"Dr. Okafor"}
+{"qid":"gen10-q42","answer":"Instrumental jazz"}
+{"qid":"gen10-q43","answer":"Genmaicha tea"}
+{"qid":"gen10-q44","answer":"Saucony shoes"}

@@ -1,0 +1,7 @@
+{
+  "name": "years-later-benchmark",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": ">=20" },
+  "dependencies": { "js-tiktoken": "1.0.21" }
+}

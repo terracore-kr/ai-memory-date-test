@@ -1,0 +1,272 @@
+[
+  {
+    "qid": "final01-q21",
+    "customer": "final01",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit. A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final01-q25",
+    "customer": "final01",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final01-q27",
+    "customer": "final01",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final01-q31",
+    "customer": "final01",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final02-q12",
+    "customer": "final02",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final02-q13",
+    "customer": "final02",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final02-q17",
+    "customer": "final02",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final02-q31",
+    "customer": "final02",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit. A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final02-q32",
+    "customer": "final02",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final03-q19",
+    "customer": "final03",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final03-q21",
+    "customer": "final03",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final03-q27",
+    "customer": "final03",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit. A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final03-q29",
+    "customer": "final03",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final03-q33",
+    "customer": "final03",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final04-q19",
+    "customer": "final04",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final04-q21",
+    "customer": "final04",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final04-q22",
+    "customer": "final04",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final04-q25",
+    "customer": "final04",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final04-q29",
+    "customer": "final04",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final04-q36",
+    "customer": "final04",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final05-q21",
+    "customer": "final05",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final05-q22",
+    "customer": "final05",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final05-q25",
+    "customer": "final05",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final05-q29",
+    "customer": "final05",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final05-q30",
+    "customer": "final05",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final05-q31",
+    "customer": "final05",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final06-q16",
+    "customer": "final06",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final06-q17",
+    "customer": "final06",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final06-q27",
+    "customer": "final06",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final06-q31",
+    "customer": "final06",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final06-q33",
+    "customer": "final06",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final06-q34",
+    "customer": "final06",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final07-q17",
+    "customer": "final07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final07-q21",
+    "customer": "final07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final07-q23",
+    "customer": "final07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final07-q24",
+    "customer": "final07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final07-q25",
+    "customer": "final07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit. A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final07-q27",
+    "customer": "final07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final07-q29",
+    "customer": "final07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit. A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final07-q33",
+    "customer": "final07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final08-q21",
+    "customer": "final08",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final08-q25",
+    "customer": "final08",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final08-q27",
+    "customer": "final08",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final08-q29",
+    "customer": "final08",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit. A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final08-q31",
+    "customer": "final08",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final09-q25",
+    "customer": "final09",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final10-q04",
+    "customer": "final10",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final10-q05",
+    "customer": "final10",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "final10-q17",
+    "customer": "final10",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final10-q18",
+    "customer": "final10",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final10-q19",
+    "customer": "final10",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final10-q23",
+    "customer": "final10",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final10-q24",
+    "customer": "final10",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "final10-q33",
+    "customer": "final10",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  }
+]

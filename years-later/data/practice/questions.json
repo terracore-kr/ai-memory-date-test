@@ -1,0 +1,10648 @@
+[
+  {
+    "qid": "gen02-q00",
+    "type": "current_value",
+    "question": "Which city do I live in now?",
+    "answer": "Asheville",
+    "accept": [
+      [
+        "Asheville"
+      ]
+    ],
+    "reject": [
+      [
+        "Portland"
+      ],
+      [
+        "Tucson"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen02",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5028
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q01",
+    "type": "previous_value",
+    "question": "Which city did I live in before my most recent move?",
+    "answer": "Tucson",
+    "accept": [
+      [
+        "Tucson"
+      ]
+    ],
+    "reject": [
+      [
+        "Asheville"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        1704
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q02",
+    "type": "current_value",
+    "question": "What is my current job title and employer?",
+    "answer": "support engineer at Fernhill Media",
+    "accept": [
+      [
+        "support engineer",
+        "Fernhill Media"
+      ]
+    ],
+    "reject": [
+      [
+        "Juniper Freight"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        6088
+      ],
+      [
+        2968,
+        3500
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q03",
+    "type": "previous_value",
+    "question": "Where did I work before my current employer?",
+    "answer": "Juniper Freight",
+    "accept": [
+      [
+        "Juniper Freight"
+      ]
+    ],
+    "reject": [
+      [
+        "Fernhill Media"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        96,
+        2432
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q04",
+    "type": "current_value",
+    "question": "What car do I drive now?",
+    "answer": "2017 Toyota Tacoma",
+    "accept": [
+      [
+        "Tacoma"
+      ]
+    ],
+    "reject": [
+      [
+        "Jetta"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen02",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        2872
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q05",
+    "type": "previous_value",
+    "question": "What car did I drive before my current one?",
+    "answer": "2018 Volkswagen Jetta",
+    "accept": [
+      [
+        "Jetta"
+      ]
+    ],
+    "reject": [
+      [
+        "Tacoma"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        168
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q06",
+    "type": "current_value",
+    "question": "What phone do I use now?",
+    "answer": "Galaxy S23",
+    "accept": [
+      [
+        "Galaxy S23"
+      ]
+    ],
+    "reject": [
+      [
+        "OnePlus 11"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3232
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q07",
+    "type": "previous_value",
+    "question": "What phone did I have before my current one?",
+    "answer": "OnePlus 11",
+    "accept": [
+      [
+        "OnePlus 11"
+      ]
+    ],
+    "reject": [
+      [
+        "Galaxy S23"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen02",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        374,
+        878
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q08",
+    "type": "current_value",
+    "question": "What is my usual coffee order these days?",
+    "answer": "cold brew with no sugar",
+    "accept": [
+      [
+        "cold brew"
+      ]
+    ],
+    "reject": [
+      [
+        "cortado"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4390
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q09",
+    "type": "previous_value",
+    "question": "What did I used to order before I changed my coffee habit?",
+    "answer": "cortados",
+    "accept": [
+      [
+        "cortado"
+      ]
+    ],
+    "reject": [
+      [
+        "cold brew"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen02",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        602
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q10",
+    "type": "current_value",
+    "question": "Which language am I learning now?",
+    "answer": "Portuguese",
+    "accept": [
+      [
+        "Portuguese"
+      ]
+    ],
+    "reject": [
+      [
+        "German"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen02",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4784
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q11",
+    "type": "previous_value",
+    "question": "Which language was I learning before I switched?",
+    "answer": "German",
+    "accept": [
+      [
+        "German"
+      ]
+    ],
+    "reject": [
+      [
+        "Portuguese"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        706
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q12",
+    "type": "current_value",
+    "question": "Which days do I go to the gym now?",
+    "answer": "Mondays, Wednesdays and Fridays",
+    "accept": [
+      [
+        "monday",
+        "wednesday",
+        "friday"
+      ],
+      [
+        "mon",
+        "wed",
+        "fri"
+      ]
+    ],
+    "reject": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3780
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q13",
+    "type": "previous_value",
+    "question": "Which days did I used to go to the gym?",
+    "answer": "Tuesdays, Thursdays and Saturdays",
+    "accept": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "reject": [
+      [
+        "monday",
+        "wednesday",
+        "friday"
+      ],
+      [
+        "mon",
+        "wed",
+        "fri"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        88
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q14",
+    "type": "current_value",
+    "question": "What is my monthly grocery budget now?",
+    "answer": "$600",
+    "accept": [
+      [
+        "$600"
+      ]
+    ],
+    "reject": [
+      [
+        "$380"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5740
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q15",
+    "type": "previous_value",
+    "question": "What was my grocery budget before I raised it?",
+    "answer": "$380",
+    "accept": [
+      [
+        "$380"
+      ]
+    ],
+    "reject": [
+      [
+        "$600"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen02",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        960
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q16",
+    "type": "current_value",
+    "question": "What pets do I have?",
+    "answer": "a cat named Wren and a dog named Moose",
+    "accept": [
+      [
+        "Wren",
+        "Moose"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        176
+      ],
+      [
+        2144
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q17",
+    "type": "count",
+    "question": "How many concerts have I been to?",
+    "answer": "7",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen02",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1218
+      ],
+      [
+        2048
+      ],
+      [
+        2286
+      ],
+      [
+        3836
+      ],
+      [
+        4122
+      ],
+      [
+        5238
+      ],
+      [
+        6442
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q18",
+    "type": "old_event",
+    "question": "Which concert did I go to around May 2024?",
+    "answer": "Thundercat",
+    "accept": [
+      [
+        "Thundercat"
+      ]
+    ],
+    "reject": [
+      [
+        "Waxahatchee"
+      ],
+      [
+        "Caroline Polachek"
+      ],
+      [
+        "Hozier"
+      ],
+      [
+        "Mitski"
+      ],
+      [
+        "Beach House"
+      ],
+      [
+        "Phoebe Bridgers"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen02",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1218
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q19",
+    "type": "count",
+    "question": "How many books have I finished?",
+    "answer": "11",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen02",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        2168
+      ],
+      [
+        2574
+      ],
+      [
+        3290,
+        5246
+      ],
+      [
+        3604
+      ],
+      [
+        4332
+      ],
+      [
+        4398
+      ],
+      [
+        4562
+      ],
+      [
+        4938
+      ],
+      [
+        5876
+      ],
+      [
+        6234
+      ],
+      [
+        6484
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q20",
+    "type": "old_event",
+    "question": "Which book did I finish around October 2024?",
+    "answer": "The Remains of the Day",
+    "accept": [
+      [
+        "The Remains of the Day"
+      ]
+    ],
+    "reject": [
+      [
+        "Station Eleven"
+      ],
+      [
+        "The Fifth Season"
+      ],
+      [
+        "Lessons in Chemistry"
+      ],
+      [
+        "Tomorrow, and Tomorrow, and Tomorrow"
+      ],
+      [
+        "Circe"
+      ],
+      [
+        "Project Hail Mary"
+      ],
+      [
+        "The Dispossessed"
+      ],
+      [
+        "The Midnight Library"
+      ],
+      [
+        "Sea of Tranquility"
+      ],
+      [
+        "Klara and the Sun"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen02",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        2168
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q22",
+    "type": "old_event",
+    "question": "Which museum did I visit around December 2024?",
+    "answer": "the Museum of Contemporary Photography",
+    "accept": [
+      [
+        "Museum of Contemporary Photography"
+      ]
+    ],
+    "reject": [
+      [
+        "Walker Art Center"
+      ],
+      [
+        "Menil Collection"
+      ],
+      [
+        "Field Museum"
+      ],
+      [
+        "Getty Center"
+      ],
+      [
+        "Whitney"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        2318
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q24",
+    "type": "old_event",
+    "question": "Whose wedding did I attend around February 2024?",
+    "answer": "my cousin Dario",
+    "accept": [
+      [
+        "Dario"
+      ]
+    ],
+    "reject": [
+      [
+        "Ingrid"
+      ],
+      [
+        "Priya"
+      ],
+      [
+        "Leo"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        738
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q25",
+    "type": "count",
+    "question": "How many races have I run?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        992
+      ],
+      [
+        1566
+      ],
+      [
+        1600
+      ],
+      [
+        2976
+      ],
+      [
+        4644
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q26",
+    "type": "old_event",
+    "question": "Which race did I run around March 2024?",
+    "answer": "the Bridge to Bridge 12K",
+    "accept": [
+      [
+        "Bridge to Bridge 12K"
+      ]
+    ],
+    "reject": [
+      [
+        "Riverfront 8K"
+      ],
+      [
+        "Lakefront half marathon"
+      ],
+      [
+        "Harvest Moon trail run"
+      ],
+      [
+        "Bolder Boulder"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen02",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        992
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q27",
+    "type": "count",
+    "question": "How many trips have I taken?",
+    "answer": "8",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen02",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1284
+      ],
+      [
+        1928,
+        6136
+      ],
+      [
+        2224
+      ],
+      [
+        4570
+      ],
+      [
+        5198
+      ],
+      [
+        6250
+      ],
+      [
+        6378
+      ],
+      [
+        6516
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q28",
+    "type": "old_event",
+    "question": "Where did I travel around May 2024?",
+    "answer": "Mexico City",
+    "accept": [
+      [
+        "Mexico City"
+      ]
+    ],
+    "reject": [
+      [
+        "Cartagena"
+      ],
+      [
+        "Vancouver"
+      ],
+      [
+        "Kyoto"
+      ],
+      [
+        "Lisbon"
+      ],
+      [
+        "Savannah"
+      ],
+      [
+        "Zion"
+      ],
+      [
+        "Edinburgh"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen02",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1284
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q32",
+    "type": "old_event",
+    "question": "Which plant did I get around March 2024?",
+    "answer": "a bird of paradise",
+    "accept": [
+      [
+        "bird of paradise"
+      ]
+    ],
+    "reject": [
+      [
+        "ponytail palm"
+      ],
+      [
+        "string of pearls"
+      ],
+      [
+        "olive tree"
+      ],
+      [
+        "jade plant"
+      ],
+      [
+        "rubber tree"
+      ],
+      [
+        "snake plant"
+      ],
+      [
+        "pothos"
+      ],
+      [
+        "peace lily"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        944
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q35",
+    "type": "stated_once",
+    "question": "Which seat do I prefer on flights?",
+    "answer": "window seats",
+    "accept": [
+      [
+        "window"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen02",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        234
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q36",
+    "type": "stated_once",
+    "question": "Who is my favorite author?",
+    "answer": "Ursula K. Le Guin",
+    "accept": [
+      [
+        "Le Guin"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen02",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        506
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q37",
+    "type": "stated_once",
+    "question": "Which herb should you leave out of recipes for me?",
+    "answer": "cilantro",
+    "accept": [
+      [
+        "cilantro"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        900
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q38",
+    "type": "stated_once",
+    "question": "Which camera do I shoot with?",
+    "answer": "Fujifilm X-T4",
+    "accept": [
+      [
+        "X-T4"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1056,
+        5366
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q39",
+    "type": "stated_once",
+    "question": "What furniture style do I like?",
+    "answer": "mid-century modern",
+    "accept": [
+      [
+        "mid century"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen02",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1210,
+        2646
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q40",
+    "type": "stated_once",
+    "question": "How do I prefer to travel when I have the choice?",
+    "answer": "trains over flying",
+    "accept": [
+      [
+        "train"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen02",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1348,
+        6616
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q41",
+    "type": "stated_once",
+    "question": "Who is my vet?",
+    "answer": "Dr. Okafor",
+    "accept": [
+      [
+        "Okafor"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen02",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1792,
+        6370
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q42",
+    "type": "stated_once",
+    "question": "What do I listen to while working?",
+    "answer": "instrumental jazz",
+    "accept": [
+      [
+        "jazz"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2232,
+        6178
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q43",
+    "type": "stated_once",
+    "question": "What tea do I drink in the evenings?",
+    "answer": "genmaicha",
+    "accept": [
+      [
+        "genmaicha"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2638
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen02-q44",
+    "type": "stated_once",
+    "question": "Which running shoes do I use?",
+    "answer": "Saucony Ride",
+    "accept": [
+      [
+        "Saucony"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen02",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        3764
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q00",
+    "type": "current_value",
+    "question": "Which city do I live in now?",
+    "answer": "Minneapolis",
+    "accept": [
+      [
+        "Minneapolis"
+      ]
+    ],
+    "reject": [
+      [
+        "Portland"
+      ],
+      [
+        "Denver"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4674
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q01",
+    "type": "previous_value",
+    "question": "Which city did I live in before my most recent move?",
+    "answer": "Denver",
+    "accept": [
+      [
+        "Denver"
+      ]
+    ],
+    "reject": [
+      [
+        "Minneapolis"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        1722,
+        4312
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q02",
+    "type": "current_value",
+    "question": "What is my current job title and employer?",
+    "answer": "project manager at Tidewater Bank",
+    "accept": [
+      [
+        "project manager",
+        "Tidewater Bank"
+      ]
+    ],
+    "reject": [
+      [
+        "Meridian Foods"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5864
+      ],
+      [
+        2702
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q03",
+    "type": "previous_value",
+    "question": "Where did I work before my current employer?",
+    "answer": "Meridian Foods",
+    "accept": [
+      [
+        "Meridian Foods"
+      ]
+    ],
+    "reject": [
+      [
+        "Tidewater Bank"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        90,
+        776
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q04",
+    "type": "current_value",
+    "question": "What car do I drive now?",
+    "answer": "2015 Honda Civic",
+    "accept": [
+      [
+        "Civic"
+      ]
+    ],
+    "reject": [
+      [
+        "Jetta"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3634
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q05",
+    "type": "previous_value",
+    "question": "What car did I drive before my current one?",
+    "answer": "2018 Volkswagen Jetta",
+    "accept": [
+      [
+        "Jetta"
+      ]
+    ],
+    "reject": [
+      [
+        "Civic"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        42
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q06",
+    "type": "current_value",
+    "question": "What phone do I use now?",
+    "answer": "Moto G Power",
+    "accept": [
+      [
+        "Moto G Power"
+      ]
+    ],
+    "reject": [
+      [
+        "iPhone 13"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3042,
+        3592
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q07",
+    "type": "previous_value",
+    "question": "What phone did I have before my current one?",
+    "answer": "iPhone 13",
+    "accept": [
+      [
+        "iPhone 13"
+      ]
+    ],
+    "reject": [
+      [
+        "Moto G Power"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        332
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q08",
+    "type": "current_value",
+    "question": "What is my usual coffee order these days?",
+    "answer": "cold brew with no sugar",
+    "accept": [
+      [
+        "cold brew"
+      ]
+    ],
+    "reject": [
+      [
+        "oat",
+        "latte"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4336
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q09",
+    "type": "previous_value",
+    "question": "What did I used to order before I changed my coffee habit?",
+    "answer": "oat-milk lattes",
+    "accept": [
+      [
+        "oat",
+        "latte"
+      ]
+    ],
+    "reject": [
+      [
+        "cold brew"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        438
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q10",
+    "type": "current_value",
+    "question": "Which language am I learning now?",
+    "answer": "Italian",
+    "accept": [
+      [
+        "Italian"
+      ]
+    ],
+    "reject": [
+      [
+        "German"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4690
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q11",
+    "type": "previous_value",
+    "question": "Which language was I learning before I switched?",
+    "answer": "German",
+    "accept": [
+      [
+        "German"
+      ]
+    ],
+    "reject": [
+      [
+        "Italian"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        744
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q12",
+    "type": "current_value",
+    "question": "Which days do I go to the gym now?",
+    "answer": "Tuesdays, Thursdays and Saturdays",
+    "accept": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "reject": [
+      [
+        "weekday",
+        "morning"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3884
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q13",
+    "type": "previous_value",
+    "question": "Which days did I used to go to the gym?",
+    "answer": "weekday mornings before work",
+    "accept": [
+      [
+        "weekday",
+        "morning"
+      ]
+    ],
+    "reject": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        34,
+        3436
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q14",
+    "type": "current_value",
+    "question": "What is my monthly grocery budget now?",
+    "answer": "$450",
+    "accept": [
+      [
+        "$450"
+      ]
+    ],
+    "reject": [
+      [
+        "$560"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5318
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q15",
+    "type": "previous_value",
+    "question": "What was my grocery budget before I raised it?",
+    "answer": "$560",
+    "accept": [
+      [
+        "$560"
+      ]
+    ],
+    "reject": [
+      [
+        "$450"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        800
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q16",
+    "type": "current_value",
+    "question": "What pets do I have?",
+    "answer": "a cat named Otis and a dog named Moose",
+    "accept": [
+      [
+        "Otis",
+        "Moose"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen03",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        146,
+        1124
+      ],
+      [
+        2140,
+        5124
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q17",
+    "type": "count",
+    "question": "How many concerts have I been to?",
+    "answer": "7",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen03",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1818
+      ],
+      [
+        2044
+      ],
+      [
+        2466
+      ],
+      [
+        2784,
+        4158
+      ],
+      [
+        3716
+      ],
+      [
+        5526
+      ],
+      [
+        6220
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q18",
+    "type": "old_event",
+    "question": "Which concert did I go to around July 2025?",
+    "answer": "The National",
+    "accept": [
+      [
+        "The National"
+      ]
+    ],
+    "reject": [
+      [
+        "Khruangbin"
+      ],
+      [
+        "Lake Street Dive"
+      ],
+      [
+        "Sylvan Esso"
+      ],
+      [
+        "Beach House"
+      ],
+      [
+        "Vampire Weekend"
+      ],
+      [
+        "Waxahatchee"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        3716
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q20",
+    "type": "old_event",
+    "question": "Which book did I finish around September 2024?",
+    "answer": "Tomorrow, and Tomorrow, and Tomorrow",
+    "accept": [
+      [
+        "Tomorrow, and Tomorrow, and Tomorrow"
+      ]
+    ],
+    "reject": [
+      [
+        "Anxious People"
+      ],
+      [
+        "Sea of Tranquility"
+      ],
+      [
+        "The Dispossessed"
+      ],
+      [
+        "Klara and the Sun"
+      ],
+      [
+        "Piranesi"
+      ],
+      [
+        "Cloud Cuckoo Land"
+      ],
+      [
+        "A Gentleman in Moscow"
+      ],
+      [
+        "Circe"
+      ],
+      [
+        "Station Eleven"
+      ],
+      [
+        "Demon Copperhead"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        2068
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q21",
+    "type": "count",
+    "question": "How many museums have I visited?",
+    "answer": "6",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen03",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        648
+      ],
+      [
+        2312,
+        3512
+      ],
+      [
+        2768
+      ],
+      [
+        3526
+      ],
+      [
+        5334
+      ],
+      [
+        5694
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q22",
+    "type": "old_event",
+    "question": "Which museum did I visit around February 2024?",
+    "answer": "the Getty Center",
+    "accept": [
+      [
+        "Getty Center"
+      ]
+    ],
+    "reject": [
+      [
+        "Kirkland Museum"
+      ],
+      [
+        "Frist Art Museum"
+      ],
+      [
+        "Nasher Sculpture Center"
+      ],
+      [
+        "Art Institute"
+      ],
+      [
+        "Field Museum"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        648
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q23",
+    "type": "count",
+    "question": "How many weddings have I attended?",
+    "answer": "4",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1940
+      ],
+      [
+        3518,
+        5550
+      ],
+      [
+        5558
+      ],
+      [
+        6106
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q24",
+    "type": "old_event",
+    "question": "Whose wedding did I attend around August 2024?",
+    "answer": "my friend Leo",
+    "accept": [
+      [
+        "Leo"
+      ]
+    ],
+    "reject": [
+      [
+        "Noor"
+      ],
+      [
+        "Renata"
+      ],
+      [
+        "Dario"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1940
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q25",
+    "type": "count",
+    "question": "How many races have I run?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen03",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1358
+      ],
+      [
+        2132,
+        6720
+      ],
+      [
+        4030
+      ],
+      [
+        4754
+      ],
+      [
+        6448
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q26",
+    "type": "old_event",
+    "question": "Which race did I run around June 2024?",
+    "answer": "the Harvest Moon trail run",
+    "accept": [
+      [
+        "Harvest Moon trail run"
+      ]
+    ],
+    "reject": [
+      [
+        "Hot Chocolate 15K"
+      ],
+      [
+        "Founders Day 5K"
+      ],
+      [
+        "Turkey Trot 5K"
+      ],
+      [
+        "Shamrock 10K"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1358
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q28",
+    "type": "old_event",
+    "question": "Where did I travel around June 2024?",
+    "answer": "Halifax",
+    "accept": [
+      [
+        "Halifax"
+      ]
+    ],
+    "reject": [
+      [
+        "Vancouver"
+      ],
+      [
+        "Mexico City"
+      ],
+      [
+        "Taipei"
+      ],
+      [
+        "Santa Fe"
+      ],
+      [
+        "Kyoto"
+      ],
+      [
+        "Cartagena"
+      ],
+      [
+        "Oaxaca"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1350
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q29",
+    "type": "count",
+    "question": "How many courses or classes have I completed?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        988
+      ],
+      [
+        3494
+      ],
+      [
+        3658
+      ],
+      [
+        4522
+      ],
+      [
+        6456
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q30",
+    "type": "old_event",
+    "question": "Which course or class did I complete around April 2024?",
+    "answer": "a public speaking course",
+    "accept": [
+      [
+        "public speaking"
+      ]
+    ],
+    "reject": [
+      [
+        "Figma basics"
+      ],
+      [
+        "SQL window functions"
+      ],
+      [
+        "bike repair"
+      ],
+      [
+        "wilderness first aid"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        988
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q31",
+    "type": "count",
+    "question": "How many plants have I gotten?",
+    "answer": "9",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        370
+      ],
+      [
+        1664
+      ],
+      [
+        2564,
+        3356
+      ],
+      [
+        2758
+      ],
+      [
+        3252
+      ],
+      [
+        3388
+      ],
+      [
+        4602,
+        6506
+      ],
+      [
+        4852
+      ],
+      [
+        5292
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q32",
+    "type": "old_event",
+    "question": "Which plant did I get around December 2023?",
+    "answer": "a ponytail palm",
+    "accept": [
+      [
+        "ponytail palm"
+      ]
+    ],
+    "reject": [
+      [
+        "jade plant"
+      ],
+      [
+        "monstera"
+      ],
+      [
+        "spider plant"
+      ],
+      [
+        "calathea"
+      ],
+      [
+        "Boston fern"
+      ],
+      [
+        "fiddle-leaf fig"
+      ],
+      [
+        "olive tree"
+      ],
+      [
+        "snake plant"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        370
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q34",
+    "type": "old_event",
+    "question": "What did I buy around March 2024?",
+    "answer": "a sewing machine",
+    "accept": [
+      [
+        "sewing machine"
+      ]
+    ],
+    "reject": [
+      [
+        "mechanical keyboard"
+      ],
+      [
+        "record player"
+      ],
+      [
+        "Dutch oven"
+      ],
+      [
+        "film camera"
+      ],
+      [
+        "headphones"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen03",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        784
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q35",
+    "type": "stated_once",
+    "question": "Which seat do I prefer on flights?",
+    "answer": "window seats",
+    "accept": [
+      [
+        "window"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen03",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        324
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q36",
+    "type": "stated_once",
+    "question": "Who is my favorite author?",
+    "answer": "Ursula K. Le Guin",
+    "accept": [
+      [
+        "Le Guin"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        534,
+        3332
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q37",
+    "type": "stated_once",
+    "question": "Which herb should you leave out of recipes for me?",
+    "answer": "cilantro",
+    "accept": [
+      [
+        "cilantro"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        808
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q38",
+    "type": "stated_once",
+    "question": "Which camera do I shoot with?",
+    "answer": "Fujifilm X-T4",
+    "accept": [
+      [
+        "X-T4"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen03",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1028
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q39",
+    "type": "stated_once",
+    "question": "What furniture style do I like?",
+    "answer": "mid-century modern",
+    "accept": [
+      [
+        "mid century"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1292
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q40",
+    "type": "stated_once",
+    "question": "How do I prefer to travel when I have the choice?",
+    "answer": "trains over flying",
+    "accept": [
+      [
+        "train"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1504
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q41",
+    "type": "stated_once",
+    "question": "Who is my vet?",
+    "answer": "Dr. Okafor",
+    "accept": [
+      [
+        "Okafor"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen03",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1892
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q42",
+    "type": "stated_once",
+    "question": "What do I listen to while working?",
+    "answer": "instrumental jazz",
+    "accept": [
+      [
+        "jazz"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen03",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2442,
+        4908
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q43",
+    "type": "stated_once",
+    "question": "What tea do I drink in the evenings?",
+    "answer": "genmaicha",
+    "accept": [
+      [
+        "genmaicha"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen03",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2970
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen03-q44",
+    "type": "stated_once",
+    "question": "Which running shoes do I use?",
+    "answer": "Saucony Ride",
+    "accept": [
+      [
+        "Saucony"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen03",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        3828
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen04-q00",
+    "type": "current_value",
+    "question": "Which city do I live in now?",
+    "answer": "Pittsburgh",
+    "accept": [
+      [
+        "Pittsburgh"
+      ]
+    ],
+    "reject": [
+      [
+        "Sacramento"
+      ],
+      [
+        "Providence"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5296
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q01",
+    "type": "previous_value",
+    "question": "Which city did I live in before my most recent move?",
+    "answer": "Providence",
+    "accept": [
+      [
+        "Providence"
+      ]
+    ],
+    "reject": [
+      [
+        "Pittsburgh"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        1830
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q02",
+    "type": "current_value",
+    "question": "What is my current job title and employer?",
+    "answer": "analytics manager at Tidewater Bank",
+    "accept": [
+      [
+        "analytics manager",
+        "Tidewater Bank"
+      ]
+    ],
+    "reject": [
+      [
+        "Oakline Robotics"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen04",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5548
+      ],
+      [
+        2508
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q03",
+    "type": "previous_value",
+    "question": "Where did I work before my current employer?",
+    "answer": "Oakline Robotics",
+    "accept": [
+      [
+        "Oakline Robotics"
+      ]
+    ],
+    "reject": [
+      [
+        "Tidewater Bank"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        84
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q04",
+    "type": "current_value",
+    "question": "What car do I drive now?",
+    "answer": "2020 Hyundai Kona",
+    "accept": [
+      [
+        "Kona"
+      ]
+    ],
+    "reject": [
+      [
+        "CX-5"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3094,
+        4046
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q05",
+    "type": "previous_value",
+    "question": "What car did I drive before my current one?",
+    "answer": "2019 Mazda CX-5",
+    "accept": [
+      [
+        "CX-5"
+      ]
+    ],
+    "reject": [
+      [
+        "Kona"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        166,
+        1398
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q06",
+    "type": "current_value",
+    "question": "What phone do I use now?",
+    "answer": "iPhone 13",
+    "accept": [
+      [
+        "iPhone 13"
+      ]
+    ],
+    "reject": [
+      [
+        "Moto G Power"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen04",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        2910
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q07",
+    "type": "previous_value",
+    "question": "What phone did I have before my current one?",
+    "answer": "Moto G Power",
+    "accept": [
+      [
+        "Moto G Power"
+      ]
+    ],
+    "reject": [
+      [
+        "iPhone 13"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        390,
+        1182
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q08",
+    "type": "current_value",
+    "question": "What is my usual coffee order these days?",
+    "answer": "black pour-over coffee",
+    "accept": [
+      [
+        "pour over"
+      ]
+    ],
+    "reject": [
+      [
+        "oat",
+        "latte"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen04",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4102
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q09",
+    "type": "previous_value",
+    "question": "What did I used to order before I changed my coffee habit?",
+    "answer": "oat-milk lattes",
+    "accept": [
+      [
+        "oat",
+        "latte"
+      ]
+    ],
+    "reject": [
+      [
+        "pour over"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        596
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q10",
+    "type": "current_value",
+    "question": "Which language am I learning now?",
+    "answer": "Swedish",
+    "accept": [
+      [
+        "Swedish"
+      ]
+    ],
+    "reject": [
+      [
+        "Korean"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4862
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q11",
+    "type": "previous_value",
+    "question": "Which language was I learning before I switched?",
+    "answer": "Korean",
+    "accept": [
+      [
+        "Korean"
+      ]
+    ],
+    "reject": [
+      [
+        "Swedish"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen04",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        668,
+        3822
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q12",
+    "type": "current_value",
+    "question": "Which days do I go to the gym now?",
+    "answer": "Mondays, Wednesdays and Fridays",
+    "accept": [
+      [
+        "monday",
+        "wednesday",
+        "friday"
+      ],
+      [
+        "mon",
+        "wed",
+        "fri"
+      ]
+    ],
+    "reject": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4110
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q13",
+    "type": "previous_value",
+    "question": "Which days did I used to go to the gym?",
+    "answer": "Tuesdays, Thursdays and Saturdays",
+    "accept": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "reject": [
+      [
+        "monday",
+        "wednesday",
+        "friday"
+      ],
+      [
+        "mon",
+        "wed",
+        "fri"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        134,
+        2460
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q14",
+    "type": "current_value",
+    "question": "What is my monthly grocery budget now?",
+    "answer": "$560",
+    "accept": [
+      [
+        "$560"
+      ]
+    ],
+    "reject": [
+      [
+        "$450"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen04",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5660
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q15",
+    "type": "previous_value",
+    "question": "What was my grocery budget before I raised it?",
+    "answer": "$450",
+    "accept": [
+      [
+        "$450"
+      ]
+    ],
+    "reject": [
+      [
+        "$560"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen04",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        908
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q16",
+    "type": "current_value",
+    "question": "What pets do I have?",
+    "answer": "a cat named Mochi and a dog named Moose",
+    "accept": [
+      [
+        "Mochi",
+        "Moose"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        16,
+        644
+      ],
+      [
+        2524
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q17",
+    "type": "count",
+    "question": "How many concerts have I been to?",
+    "answer": "7",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen04",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1530
+      ],
+      [
+        1840
+      ],
+      [
+        3952
+      ],
+      [
+        4086
+      ],
+      [
+        5184
+      ],
+      [
+        5878
+      ],
+      [
+        6162
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q18",
+    "type": "old_event",
+    "question": "Which concert did I go to around February 2026?",
+    "answer": "Vampire Weekend",
+    "accept": [
+      [
+        "Vampire Weekend"
+      ]
+    ],
+    "reject": [
+      [
+        "The National"
+      ],
+      [
+        "Hozier"
+      ],
+      [
+        "Phoebe Bridgers"
+      ],
+      [
+        "Khruangbin"
+      ],
+      [
+        "Fleet Foxes"
+      ],
+      [
+        "Lake Street Dive"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        5184
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q20",
+    "type": "old_event",
+    "question": "Which book did I finish around January 2024?",
+    "answer": "A Gentleman in Moscow",
+    "accept": [
+      [
+        "A Gentleman in Moscow"
+      ]
+    ],
+    "reject": [
+      [
+        "Cloud Cuckoo Land"
+      ],
+      [
+        "Hamnet"
+      ],
+      [
+        "The Midnight Library"
+      ],
+      [
+        "The Remains of the Day"
+      ],
+      [
+        "Sea of Tranquility"
+      ],
+      [
+        "Klara and the Sun"
+      ],
+      [
+        "The Fifth Season"
+      ],
+      [
+        "Demon Copperhead"
+      ],
+      [
+        "The Dispossessed"
+      ],
+      [
+        "Pachinko"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen04",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        454
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q21",
+    "type": "count",
+    "question": "How many museums have I visited?",
+    "answer": "6",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen04",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1190
+      ],
+      [
+        2164
+      ],
+      [
+        2958
+      ],
+      [
+        3578
+      ],
+      [
+        4846
+      ],
+      [
+        5902
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q22",
+    "type": "old_event",
+    "question": "Which museum did I visit around May 2024?",
+    "answer": "the Kirkland Museum",
+    "accept": [
+      [
+        "Kirkland Museum"
+      ]
+    ],
+    "reject": [
+      [
+        "Getty Center"
+      ],
+      [
+        "Nasher Sculpture Center"
+      ],
+      [
+        "Field Museum"
+      ],
+      [
+        "Frist Art Museum"
+      ],
+      [
+        "Museum of Flight"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1190
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q23",
+    "type": "count",
+    "question": "How many weddings have I attended?",
+    "answer": "4",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        254
+      ],
+      [
+        438
+      ],
+      [
+        1732,
+        3742
+      ],
+      [
+        4446
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q24",
+    "type": "old_event",
+    "question": "Whose wedding did I attend around July 2024?",
+    "answer": "my friend Leo",
+    "accept": [
+      [
+        "Leo"
+      ]
+    ],
+    "reject": [
+      [
+        "Noor"
+      ],
+      [
+        "Tobias"
+      ],
+      [
+        "Dario"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen04",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1732,
+        3742
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q25",
+    "type": "count",
+    "question": "How many races have I run?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen04",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1214
+      ],
+      [
+        1740
+      ],
+      [
+        3702
+      ],
+      [
+        5030,
+        5612
+      ],
+      [
+        5216
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q26",
+    "type": "old_event",
+    "question": "Which race did I run around May 2024?",
+    "answer": "the Shamrock 10K",
+    "accept": [
+      [
+        "Shamrock 10K"
+      ]
+    ],
+    "reject": [
+      [
+        "Founders Day 5K"
+      ],
+      [
+        "Harvest Moon trail run"
+      ],
+      [
+        "Hot Chocolate 15K"
+      ],
+      [
+        "Turkey Trot 5K"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen04",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1214
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q27",
+    "type": "count",
+    "question": "How many trips have I taken?",
+    "answer": "8",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen04",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        964
+      ],
+      [
+        1822,
+        6214
+      ],
+      [
+        2058
+      ],
+      [
+        3374
+      ],
+      [
+        3486
+      ],
+      [
+        3928
+      ],
+      [
+        4582
+      ],
+      [
+        5564
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q28",
+    "type": "old_event",
+    "question": "Where did I travel around March 2024?",
+    "answer": "Halifax",
+    "accept": [
+      [
+        "Halifax"
+      ]
+    ],
+    "reject": [
+      [
+        "Reykjavik"
+      ],
+      [
+        "Oaxaca"
+      ],
+      [
+        "Santa Fe"
+      ],
+      [
+        "Savannah"
+      ],
+      [
+        "Banff"
+      ],
+      [
+        "Montreal"
+      ],
+      [
+        "Taipei"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen04",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        964
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q30",
+    "type": "old_event",
+    "question": "Which course or class did I complete around November 2024?",
+    "answer": "a sourdough workshop",
+    "accept": [
+      [
+        "sourdough"
+      ]
+    ],
+    "reject": [
+      [
+        "public speaking"
+      ],
+      [
+        "pottery wheel"
+      ],
+      [
+        "watercolor"
+      ],
+      [
+        "bike repair"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen04",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        2318
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q32",
+    "type": "old_event",
+    "question": "Which plant did I get around March 2024?",
+    "answer": "a fiddle-leaf fig",
+    "accept": [
+      [
+        "fiddle-leaf fig"
+      ]
+    ],
+    "reject": [
+      [
+        "olive tree"
+      ],
+      [
+        "pothos"
+      ],
+      [
+        "snake plant"
+      ],
+      [
+        "rubber tree"
+      ],
+      [
+        "monstera"
+      ],
+      [
+        "Boston fern"
+      ],
+      [
+        "string of pearls"
+      ],
+      [
+        "spider plant"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        884
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q33",
+    "type": "count",
+    "question": "How many big purchases have I made?",
+    "answer": "6",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen04",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1806
+      ],
+      [
+        2734
+      ],
+      [
+        4374
+      ],
+      [
+        5102
+      ],
+      [
+        5232
+      ],
+      [
+        6546
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q34",
+    "type": "old_event",
+    "question": "What did I buy around August 2024?",
+    "answer": "a two-person tent",
+    "accept": [
+      [
+        "tent"
+      ]
+    ],
+    "reject": [
+      [
+        "headphones"
+      ],
+      [
+        "film camera"
+      ],
+      [
+        "road bike"
+      ],
+      [
+        "record player"
+      ],
+      [
+        "kayak"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1806
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q35",
+    "type": "stated_once",
+    "question": "Which seat do I prefer on flights?",
+    "answer": "window seats",
+    "accept": [
+      [
+        "window"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        270
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q36",
+    "type": "stated_once",
+    "question": "Who is my favorite author?",
+    "answer": "Ursula K. Le Guin",
+    "accept": [
+      [
+        "Le Guin"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen04",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        470,
+        2204
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q37",
+    "type": "stated_once",
+    "question": "Which herb should you leave out of recipes for me?",
+    "answer": "cilantro",
+    "accept": [
+      [
+        "cilantro"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        924
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q38",
+    "type": "stated_once",
+    "question": "Which camera do I shoot with?",
+    "answer": "Fujifilm X-T4",
+    "accept": [
+      [
+        "X-T4"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen04",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1038
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q39",
+    "type": "stated_once",
+    "question": "What furniture style do I like?",
+    "answer": "mid-century modern",
+    "accept": [
+      [
+        "mid century"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen04",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1354
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q40",
+    "type": "stated_once",
+    "question": "How do I prefer to travel when I have the choice?",
+    "answer": "trains over flying",
+    "accept": [
+      [
+        "train"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen04",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1570
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q41",
+    "type": "stated_once",
+    "question": "Who is my vet?",
+    "answer": "Dr. Okafor",
+    "accept": [
+      [
+        "Okafor"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1930
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q42",
+    "type": "stated_once",
+    "question": "What do I listen to while working?",
+    "answer": "instrumental jazz",
+    "accept": [
+      [
+        "jazz"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2392,
+        2846
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q43",
+    "type": "stated_once",
+    "question": "What tea do I drink in the evenings?",
+    "answer": "genmaicha",
+    "accept": [
+      [
+        "genmaicha"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen04",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2920
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen04-q44",
+    "type": "stated_once",
+    "question": "Which running shoes do I use?",
+    "answer": "Saucony Ride",
+    "accept": [
+      [
+        "Saucony"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen04",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        3978
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen05-q00",
+    "type": "current_value",
+    "question": "Which city do I live in now?",
+    "answer": "Chicago",
+    "accept": [
+      [
+        "Chicago"
+      ]
+    ],
+    "reject": [
+      [
+        "Minneapolis"
+      ],
+      [
+        "Richmond"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5082
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q01",
+    "type": "previous_value",
+    "question": "Which city did I live in before my most recent move?",
+    "answer": "Richmond",
+    "accept": [
+      [
+        "Richmond"
+      ]
+    ],
+    "reject": [
+      [
+        "Chicago"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen05",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        2004
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q02",
+    "type": "current_value",
+    "question": "What is my current job title and employer?",
+    "answer": "data analyst at Juniper Freight",
+    "accept": [
+      [
+        "data analyst",
+        "Juniper Freight"
+      ]
+    ],
+    "reject": [
+      [
+        "Kestrel Logistics"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen05",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5396
+      ],
+      [
+        2486
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q03",
+    "type": "previous_value",
+    "question": "Where did I work before my current employer?",
+    "answer": "Kestrel Logistics",
+    "accept": [
+      [
+        "Kestrel Logistics"
+      ]
+    ],
+    "reject": [
+      [
+        "Juniper Freight"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        136,
+        1718
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q04",
+    "type": "current_value",
+    "question": "What car do I drive now?",
+    "answer": "2023 Kia Niro",
+    "accept": [
+      [
+        "Niro"
+      ]
+    ],
+    "reject": [
+      [
+        "Outback"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen05",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3146
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q05",
+    "type": "previous_value",
+    "question": "What car did I drive before my current one?",
+    "answer": "2022 Subaru Outback",
+    "accept": [
+      [
+        "Outback"
+      ]
+    ],
+    "reject": [
+      [
+        "Niro"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen05",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        160
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q06",
+    "type": "current_value",
+    "question": "What phone do I use now?",
+    "answer": "Pixel 6",
+    "accept": [
+      [
+        "Pixel 6"
+      ]
+    ],
+    "reject": [
+      [
+        "iPhone 13"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        2946,
+        4014
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q07",
+    "type": "previous_value",
+    "question": "What phone did I have before my current one?",
+    "answer": "iPhone 13",
+    "accept": [
+      [
+        "iPhone 13"
+      ]
+    ],
+    "reject": [
+      [
+        "Pixel 6"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        366,
+        1980
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q08",
+    "type": "current_value",
+    "question": "What is my usual coffee order these days?",
+    "answer": "black pour-over coffee",
+    "accept": [
+      [
+        "pour over"
+      ]
+    ],
+    "reject": [
+      [
+        "cortado"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4312,
+        4978
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q09",
+    "type": "previous_value",
+    "question": "What did I used to order before I changed my coffee habit?",
+    "answer": "cortados",
+    "accept": [
+      [
+        "cortado"
+      ]
+    ],
+    "reject": [
+      [
+        "pour over"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        534
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q10",
+    "type": "current_value",
+    "question": "Which language am I learning now?",
+    "answer": "Korean",
+    "accept": [
+      [
+        "Korean"
+      ]
+    ],
+    "reject": [
+      [
+        "Portuguese"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen05",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4264
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q11",
+    "type": "previous_value",
+    "question": "Which language was I learning before I switched?",
+    "answer": "Portuguese",
+    "accept": [
+      [
+        "Portuguese"
+      ]
+    ],
+    "reject": [
+      [
+        "Korean"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        758
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q12",
+    "type": "current_value",
+    "question": "Which days do I go to the gym now?",
+    "answer": "Tuesdays, Thursdays and Saturdays",
+    "accept": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "reject": [
+      [
+        "weekday",
+        "morning"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen05",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3830
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q13",
+    "type": "previous_value",
+    "question": "Which days did I used to go to the gym?",
+    "answer": "weekday mornings before work",
+    "accept": [
+      [
+        "weekday",
+        "morning"
+      ]
+    ],
+    "reject": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen05",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        0
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q14",
+    "type": "current_value",
+    "question": "What is my monthly grocery budget now?",
+    "answer": "$380",
+    "accept": [
+      [
+        "$380"
+      ]
+    ],
+    "reject": [
+      [
+        "$700"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5420
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q15",
+    "type": "previous_value",
+    "question": "What was my grocery budget before I raised it?",
+    "answer": "$700",
+    "accept": [
+      [
+        "$700"
+      ]
+    ],
+    "reject": [
+      [
+        "$380"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen05",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        790
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q16",
+    "type": "current_value",
+    "question": "What pets do I have?",
+    "answer": "a cat named Miso and a dog named Tilly",
+    "accept": [
+      [
+        "Miso",
+        "Tilly"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen05",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        32,
+        1106
+      ],
+      [
+        2270
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q20",
+    "type": "old_event",
+    "question": "Which book did I finish around January 2024?",
+    "answer": "Cloud Cuckoo Land",
+    "accept": [
+      [
+        "Cloud Cuckoo Land"
+      ]
+    ],
+    "reject": [
+      [
+        "A Gentleman in Moscow"
+      ],
+      [
+        "Pachinko"
+      ],
+      [
+        "Sea of Tranquility"
+      ],
+      [
+        "Project Hail Mary"
+      ],
+      [
+        "Circe"
+      ],
+      [
+        "Piranesi"
+      ],
+      [
+        "Station Eleven"
+      ],
+      [
+        "The Midnight Library"
+      ],
+      [
+        "The Overstory"
+      ],
+      [
+        "Lessons in Chemistry"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        414
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q22",
+    "type": "old_event",
+    "question": "Which museum did I visit around May 2024?",
+    "answer": "the Art Institute",
+    "accept": [
+      [
+        "Art Institute"
+      ]
+    ],
+    "reject": [
+      [
+        "Field Museum"
+      ],
+      [
+        "Museum of Flight"
+      ],
+      [
+        "Getty Center"
+      ],
+      [
+        "Kirkland Museum"
+      ],
+      [
+        "Nasher Sculpture Center"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1202,
+        5090
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q24",
+    "type": "old_event",
+    "question": "Whose wedding did I attend around September 2024?",
+    "answer": "my cousin Noor",
+    "accept": [
+      [
+        "Noor"
+      ]
+    ],
+    "reject": [
+      [
+        "Dario"
+      ],
+      [
+        "Leo"
+      ],
+      [
+        "Ingrid"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen05",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1972
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q25",
+    "type": "count",
+    "question": "How many races have I run?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen05",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        3050,
+        6550
+      ],
+      [
+        3758
+      ],
+      [
+        3886,
+        6032
+      ],
+      [
+        4898
+      ],
+      [
+        5268
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q26",
+    "type": "old_event",
+    "question": "Which race did I run around March 2025?",
+    "answer": "the Riverfront 8K",
+    "accept": [
+      [
+        "Riverfront 8K"
+      ]
+    ],
+    "reject": [
+      [
+        "Bolder Boulder"
+      ],
+      [
+        "Founders Day 5K"
+      ],
+      [
+        "Colfax 10 miler"
+      ],
+      [
+        "Hot Chocolate 15K"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        3050,
+        6550
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q28",
+    "type": "old_event",
+    "question": "Where did I travel around April 2025?",
+    "answer": "Montreal",
+    "accept": [
+      [
+        "Montreal"
+      ]
+    ],
+    "reject": [
+      [
+        "Zion"
+      ],
+      [
+        "Vancouver"
+      ],
+      [
+        "Charleston"
+      ],
+      [
+        "Santa Fe"
+      ],
+      [
+        "Oaxaca"
+      ],
+      [
+        "Edinburgh"
+      ],
+      [
+        "Savannah"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen05",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        3194
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q30",
+    "type": "old_event",
+    "question": "Which course or class did I complete around January 2025?",
+    "answer": "a SQL window functions course",
+    "accept": [
+      [
+        "SQL window functions"
+      ]
+    ],
+    "reject": [
+      [
+        "public speaking"
+      ],
+      [
+        "sourdough"
+      ],
+      [
+        "beginner welding"
+      ],
+      [
+        "wilderness first aid"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        2850
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q31",
+    "type": "count",
+    "question": "How many plants have I gotten?",
+    "answer": "9",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        268
+      ],
+      [
+        614
+      ],
+      [
+        1750
+      ],
+      [
+        2302
+      ],
+      [
+        2842
+      ],
+      [
+        3154
+      ],
+      [
+        3742
+      ],
+      [
+        5976
+      ],
+      [
+        6072
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q32",
+    "type": "old_event",
+    "question": "Which plant did I get around December 2023?",
+    "answer": "a monstera",
+    "accept": [
+      [
+        "monstera"
+      ]
+    ],
+    "reject": [
+      [
+        "peace lily"
+      ],
+      [
+        "ZZ plant"
+      ],
+      [
+        "fiddle-leaf fig"
+      ],
+      [
+        "ponytail palm"
+      ],
+      [
+        "snake plant"
+      ],
+      [
+        "string of pearls"
+      ],
+      [
+        "calathea"
+      ],
+      [
+        "olive tree"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        268
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q34",
+    "type": "old_event",
+    "question": "What did I buy around February 2024?",
+    "answer": "a road bike",
+    "accept": [
+      [
+        "road bike"
+      ]
+    ],
+    "reject": [
+      [
+        "sewing machine"
+      ],
+      [
+        "tent"
+      ],
+      [
+        "stand mixer"
+      ],
+      [
+        "Dutch oven"
+      ],
+      [
+        "kayak"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen05",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        654
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q35",
+    "type": "stated_once",
+    "question": "Which seat do I prefer on flights?",
+    "answer": "window seats",
+    "accept": [
+      [
+        "window"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen05",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        226,
+        920
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q36",
+    "type": "stated_once",
+    "question": "Who is my favorite author?",
+    "answer": "Ursula K. Le Guin",
+    "accept": [
+      [
+        "Le Guin"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen05",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        502
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q37",
+    "type": "stated_once",
+    "question": "Which herb should you leave out of recipes for me?",
+    "answer": "cilantro",
+    "accept": [
+      [
+        "cilantro"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen05",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        832
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q38",
+    "type": "stated_once",
+    "question": "Which camera do I shoot with?",
+    "answer": "Fujifilm X-T4",
+    "accept": [
+      [
+        "X-T4"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        936
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q39",
+    "type": "stated_once",
+    "question": "What furniture style do I like?",
+    "answer": "mid-century modern",
+    "accept": [
+      [
+        "mid century"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen05",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1122
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q40",
+    "type": "stated_once",
+    "question": "How do I prefer to travel when I have the choice?",
+    "answer": "trains over flying",
+    "accept": [
+      [
+        "train"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1330
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q41",
+    "type": "stated_once",
+    "question": "Who is my vet?",
+    "answer": "Dr. Okafor",
+    "accept": [
+      [
+        "Okafor"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1908
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q42",
+    "type": "stated_once",
+    "question": "What do I listen to while working?",
+    "answer": "instrumental jazz",
+    "accept": [
+      [
+        "jazz"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2350,
+        3878
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q43",
+    "type": "stated_once",
+    "question": "What tea do I drink in the evenings?",
+    "answer": "genmaicha",
+    "accept": [
+      [
+        "genmaicha"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen05",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2938
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen05-q44",
+    "type": "stated_once",
+    "question": "Which running shoes do I use?",
+    "answer": "Saucony Ride",
+    "accept": [
+      [
+        "Saucony"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen05",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        3710,
+        4208
+      ]
+    ],
+    "question_date": "2026-11-01"
+  },
+  {
+    "qid": "gen07-q00",
+    "type": "current_value",
+    "question": "Which city do I live in now?",
+    "answer": "Minneapolis",
+    "accept": [
+      [
+        "Minneapolis"
+      ]
+    ],
+    "reject": [
+      [
+        "Pittsburgh"
+      ],
+      [
+        "Omaha"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen07",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4722
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q01",
+    "type": "previous_value",
+    "question": "Which city did I live in before my most recent move?",
+    "answer": "Omaha",
+    "accept": [
+      [
+        "Omaha"
+      ]
+    ],
+    "reject": [
+      [
+        "Minneapolis"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        2026
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q02",
+    "type": "current_value",
+    "question": "What is my current job title and employer?",
+    "answer": "senior analyst at Meridian Foods",
+    "accept": [
+      [
+        "senior analyst",
+        "Meridian Foods"
+      ]
+    ],
+    "reject": [
+      [
+        "Kestrel Logistics"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        6006
+      ],
+      [
+        2560
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q03",
+    "type": "previous_value",
+    "question": "Where did I work before my current employer?",
+    "answer": "Kestrel Logistics",
+    "accept": [
+      [
+        "Kestrel Logistics"
+      ]
+    ],
+    "reject": [
+      [
+        "Meridian Foods"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        204
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q04",
+    "type": "current_value",
+    "question": "What car do I drive now?",
+    "answer": "2021 Toyota Prius",
+    "accept": [
+      [
+        "Prius"
+      ]
+    ],
+    "reject": [
+      [
+        "Civic"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen07",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3252,
+        4666
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q05",
+    "type": "previous_value",
+    "question": "What car did I drive before my current one?",
+    "answer": "2015 Honda Civic",
+    "accept": [
+      [
+        "Civic"
+      ]
+    ],
+    "reject": [
+      [
+        "Prius"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen07",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        82
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q06",
+    "type": "current_value",
+    "question": "What phone do I use now?",
+    "answer": "iPhone 13",
+    "accept": [
+      [
+        "iPhone 13"
+      ]
+    ],
+    "reject": [
+      [
+        "Pixel 8"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        2828
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q07",
+    "type": "previous_value",
+    "question": "What phone did I have before my current one?",
+    "answer": "Pixel 8",
+    "accept": [
+      [
+        "Pixel 8"
+      ]
+    ],
+    "reject": [
+      [
+        "iPhone 13"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen07",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        278
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q08",
+    "type": "current_value",
+    "question": "What is my usual coffee order these days?",
+    "answer": "black pour-over coffee",
+    "accept": [
+      [
+        "pour over"
+      ]
+    ],
+    "reject": [
+      [
+        "cold brew"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen07",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4512
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q09",
+    "type": "previous_value",
+    "question": "What did I used to order before I changed my coffee habit?",
+    "answer": "cold brew with no sugar",
+    "accept": [
+      [
+        "cold brew"
+      ]
+    ],
+    "reject": [
+      [
+        "pour over"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen07",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        406,
+        2780
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q10",
+    "type": "current_value",
+    "question": "Which language am I learning now?",
+    "answer": "Swedish",
+    "accept": [
+      [
+        "Swedish"
+      ]
+    ],
+    "reject": [
+      [
+        "French"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4380,
+        6586
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q11",
+    "type": "previous_value",
+    "question": "Which language was I learning before I switched?",
+    "answer": "French",
+    "accept": [
+      [
+        "French"
+      ]
+    ],
+    "reject": [
+      [
+        "Swedish"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        622
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q12",
+    "type": "current_value",
+    "question": "Which days do I go to the gym now?",
+    "answer": "Tuesdays, Thursdays and Saturdays",
+    "accept": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "reject": [
+      [
+        "weekday",
+        "morning"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen07",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3840
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q13",
+    "type": "previous_value",
+    "question": "Which days did I used to go to the gym?",
+    "answer": "weekday mornings before work",
+    "accept": [
+      [
+        "weekday",
+        "morning"
+      ]
+    ],
+    "reject": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        238
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q14",
+    "type": "current_value",
+    "question": "What is my monthly grocery budget now?",
+    "answer": "$700",
+    "accept": [
+      [
+        "$700"
+      ]
+    ],
+    "reject": [
+      [
+        "$600"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen07",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5636
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q15",
+    "type": "previous_value",
+    "question": "What was my grocery budget before I raised it?",
+    "answer": "$600",
+    "accept": [
+      [
+        "$600"
+      ]
+    ],
+    "reject": [
+      [
+        "$700"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        782
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q16",
+    "type": "current_value",
+    "question": "What pets do I have?",
+    "answer": "a cat named Otis and a dog named Moose",
+    "accept": [
+      [
+        "Otis",
+        "Moose"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        74
+      ],
+      [
+        2244,
+        6226
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q18",
+    "type": "old_event",
+    "question": "Which concert did I go to around February 2024?",
+    "answer": "Caroline Polachek",
+    "accept": [
+      [
+        "Caroline Polachek"
+      ]
+    ],
+    "reject": [
+      [
+        "Thundercat"
+      ],
+      [
+        "Sylvan Esso"
+      ],
+      [
+        "Big Thief"
+      ],
+      [
+        "The National"
+      ],
+      [
+        "Beach House"
+      ],
+      [
+        "Fleet Foxes"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        526
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q20",
+    "type": "old_event",
+    "question": "Which book did I finish around December 2023?",
+    "answer": "Klara and the Sun",
+    "accept": [
+      [
+        "Klara and the Sun"
+      ]
+    ],
+    "reject": [
+      [
+        "The Midnight Library"
+      ],
+      [
+        "The Remains of the Day"
+      ],
+      [
+        "Piranesi"
+      ],
+      [
+        "Lessons in Chemistry"
+      ],
+      [
+        "Demon Copperhead"
+      ],
+      [
+        "Hamnet"
+      ],
+      [
+        "Tomorrow, and Tomorrow, and Tomorrow"
+      ],
+      [
+        "Project Hail Mary"
+      ],
+      [
+        "The Fifth Season"
+      ],
+      [
+        "Anxious People"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        286
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q21",
+    "type": "count",
+    "question": "How many museums have I visited?",
+    "answer": "6",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen07",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        614
+      ],
+      [
+        1122
+      ],
+      [
+        2196,
+        5434
+      ],
+      [
+        3310
+      ],
+      [
+        4396
+      ],
+      [
+        5862
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q22",
+    "type": "old_event",
+    "question": "Which museum did I visit around February 2024?",
+    "answer": "the Frist Art Museum",
+    "accept": [
+      [
+        "Frist Art Museum"
+      ]
+    ],
+    "reject": [
+      [
+        "Whitney"
+      ],
+      [
+        "Field Museum"
+      ],
+      [
+        "Getty Center"
+      ],
+      [
+        "Museum of Contemporary Photography"
+      ],
+      [
+        "Kirkland Museum"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen07",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        614
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q23",
+    "type": "count",
+    "question": "How many weddings have I attended?",
+    "answer": "4",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen07",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1562
+      ],
+      [
+        3758
+      ],
+      [
+        4970
+      ],
+      [
+        5934
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q24",
+    "type": "old_event",
+    "question": "Whose wedding did I attend around July 2024?",
+    "answer": "my old boss Renata",
+    "accept": [
+      [
+        "Renata"
+      ]
+    ],
+    "reject": [
+      [
+        "Noor"
+      ],
+      [
+        "Marcus"
+      ],
+      [
+        "Dario"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen07",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1562
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q25",
+    "type": "count",
+    "question": "How many races have I run?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        798
+      ],
+      [
+        1482,
+        4898
+      ],
+      [
+        4332
+      ],
+      [
+        5394
+      ],
+      [
+        5998
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q26",
+    "type": "old_event",
+    "question": "Which race did I run around March 2024?",
+    "answer": "the Shamrock 10K",
+    "accept": [
+      [
+        "Shamrock 10K"
+      ]
+    ],
+    "reject": [
+      [
+        "Harvest Moon trail run"
+      ],
+      [
+        "Founders Day 5K"
+      ],
+      [
+        "Lakefront half marathon"
+      ],
+      [
+        "Turkey Trot 5K"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        798
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q27",
+    "type": "count",
+    "question": "How many trips have I taken?",
+    "answer": "8",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        270
+      ],
+      [
+        1992
+      ],
+      [
+        2180
+      ],
+      [
+        2764
+      ],
+      [
+        3782
+      ],
+      [
+        3888
+      ],
+      [
+        4922
+      ],
+      [
+        5426
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q28",
+    "type": "old_event",
+    "question": "Where did I travel around December 2023?",
+    "answer": "Charleston",
+    "accept": [
+      [
+        "Charleston"
+      ]
+    ],
+    "reject": [
+      [
+        "Edinburgh"
+      ],
+      [
+        "Reykjavik"
+      ],
+      [
+        "Santa Fe"
+      ],
+      [
+        "Vancouver"
+      ],
+      [
+        "Kyoto"
+      ],
+      [
+        "Mexico City"
+      ],
+      [
+        "Lisbon"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen07",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        270
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q30",
+    "type": "old_event",
+    "question": "Which course or class did I complete around June 2024?",
+    "answer": "a public speaking course",
+    "accept": [
+      [
+        "public speaking"
+      ]
+    ],
+    "reject": [
+      [
+        "pottery wheel"
+      ],
+      [
+        "intro to Bayesian statistics"
+      ],
+      [
+        "watercolor"
+      ],
+      [
+        "Figma basics"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen07",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1370,
+        2568
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q32",
+    "type": "old_event",
+    "question": "Which plant did I get around August 2024?",
+    "answer": "a monstera",
+    "accept": [
+      [
+        "monstera"
+      ]
+    ],
+    "reject": [
+      [
+        "string of pearls"
+      ],
+      [
+        "calathea"
+      ],
+      [
+        "jade plant"
+      ],
+      [
+        "Boston fern"
+      ],
+      [
+        "bird of paradise"
+      ],
+      [
+        "olive tree"
+      ],
+      [
+        "ZZ plant"
+      ],
+      [
+        "spider plant"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1766
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q33",
+    "type": "count",
+    "question": "How many big purchases have I made?",
+    "answer": "6",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen07",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1490
+      ],
+      [
+        2010,
+        6694
+      ],
+      [
+        2852,
+        6080
+      ],
+      [
+        4778
+      ],
+      [
+        4978
+      ],
+      [
+        5132
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q34",
+    "type": "old_event",
+    "question": "What did I buy around July 2024?",
+    "answer": "a road bike",
+    "accept": [
+      [
+        "road bike"
+      ]
+    ],
+    "reject": [
+      [
+        "film camera"
+      ],
+      [
+        "stand mixer"
+      ],
+      [
+        "kayak"
+      ],
+      [
+        "record player"
+      ],
+      [
+        "Dutch oven"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1490
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q35",
+    "type": "stated_once",
+    "question": "Which seat do I prefer on flights?",
+    "answer": "window seats",
+    "accept": [
+      [
+        "window"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen07",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        342,
+        1090
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q36",
+    "type": "stated_once",
+    "question": "Who is my favorite author?",
+    "answer": "Ursula K. Le Guin",
+    "accept": [
+      [
+        "Le Guin"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen07",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        414
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q37",
+    "type": "stated_once",
+    "question": "Which herb should you leave out of recipes for me?",
+    "answer": "cilantro",
+    "accept": [
+      [
+        "cilantro"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen07",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        790
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q38",
+    "type": "stated_once",
+    "question": "Which camera do I shoot with?",
+    "answer": "Fujifilm X-T4",
+    "accept": [
+      [
+        "X-T4"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1074
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q39",
+    "type": "stated_once",
+    "question": "What furniture style do I like?",
+    "answer": "mid-century modern",
+    "accept": [
+      [
+        "mid century"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen07",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1170,
+        2772
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q40",
+    "type": "stated_once",
+    "question": "How do I prefer to travel when I have the choice?",
+    "answer": "trains over flying",
+    "accept": [
+      [
+        "train"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen07",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1394
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q41",
+    "type": "stated_once",
+    "question": "Who is my vet?",
+    "answer": "Dr. Okafor",
+    "accept": [
+      [
+        "Okafor"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen07",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1814
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q42",
+    "type": "stated_once",
+    "question": "What do I listen to while working?",
+    "answer": "instrumental jazz",
+    "accept": [
+      [
+        "jazz"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2252
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q43",
+    "type": "stated_once",
+    "question": "What tea do I drink in the evenings?",
+    "answer": "genmaicha",
+    "accept": [
+      [
+        "genmaicha"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen07",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2876
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen07-q44",
+    "type": "stated_once",
+    "question": "Which running shoes do I use?",
+    "answer": "Saucony Ride",
+    "accept": [
+      [
+        "Saucony"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen07",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        3668,
+        5806
+      ]
+    ],
+    "question_date": "2026-10-31"
+  },
+  {
+    "qid": "gen08-q00",
+    "type": "current_value",
+    "question": "Which city do I live in now?",
+    "answer": "Asheville",
+    "accept": [
+      [
+        "Asheville"
+      ]
+    ],
+    "reject": [
+      [
+        "Pittsburgh"
+      ],
+      [
+        "Madison"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen08",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4896,
+        6072
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q01",
+    "type": "previous_value",
+    "question": "Which city did I live in before my most recent move?",
+    "answer": "Madison",
+    "accept": [
+      [
+        "Madison"
+      ]
+    ],
+    "reject": [
+      [
+        "Asheville"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen08",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        2248,
+        3318
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q02",
+    "type": "current_value",
+    "question": "What is my current job title and employer?",
+    "answer": "senior analyst at Oakline Robotics",
+    "accept": [
+      [
+        "senior analyst",
+        "Oakline Robotics"
+      ]
+    ],
+    "reject": [
+      [
+        "Tidewater Bank"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen08",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5752
+      ],
+      [
+        2998
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q03",
+    "type": "previous_value",
+    "question": "Where did I work before my current employer?",
+    "answer": "Tidewater Bank",
+    "accept": [
+      [
+        "Tidewater Bank"
+      ]
+    ],
+    "reject": [
+      [
+        "Oakline Robotics"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen08",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        0
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q04",
+    "type": "current_value",
+    "question": "What car do I drive now?",
+    "answer": "2021 Toyota Prius",
+    "accept": [
+      [
+        "Prius"
+      ]
+    ],
+    "reject": [
+      [
+        "Civic"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3310
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q05",
+    "type": "previous_value",
+    "question": "What car did I drive before my current one?",
+    "answer": "2015 Honda Civic",
+    "accept": [
+      [
+        "Civic"
+      ]
+    ],
+    "reject": [
+      [
+        "Prius"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        10
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q06",
+    "type": "current_value",
+    "question": "What phone do I use now?",
+    "answer": "Moto G Power",
+    "accept": [
+      [
+        "Moto G Power"
+      ]
+    ],
+    "reject": [
+      [
+        "Pixel 6"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        2930
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q07",
+    "type": "previous_value",
+    "question": "What phone did I have before my current one?",
+    "answer": "Pixel 6",
+    "accept": [
+      [
+        "Pixel 6"
+      ]
+    ],
+    "reject": [
+      [
+        "Moto G Power"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen08",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        246
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q08",
+    "type": "current_value",
+    "question": "What is my usual coffee order these days?",
+    "answer": "oat-milk lattes",
+    "accept": [
+      [
+        "oat",
+        "latte"
+      ]
+    ],
+    "reject": [
+      [
+        "cortado"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen08",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4142,
+        5696
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q09",
+    "type": "previous_value",
+    "question": "What did I used to order before I changed my coffee habit?",
+    "answer": "cortados",
+    "accept": [
+      [
+        "cortado"
+      ]
+    ],
+    "reject": [
+      [
+        "oat",
+        "latte"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        536,
+        966
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q10",
+    "type": "current_value",
+    "question": "Which language am I learning now?",
+    "answer": "German",
+    "accept": [
+      [
+        "German"
+      ]
+    ],
+    "reject": [
+      [
+        "Korean"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4704,
+        5326
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q11",
+    "type": "previous_value",
+    "question": "Which language was I learning before I switched?",
+    "answer": "Korean",
+    "accept": [
+      [
+        "Korean"
+      ]
+    ],
+    "reject": [
+      [
+        "German"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen08",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        746
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q12",
+    "type": "current_value",
+    "question": "Which days do I go to the gym now?",
+    "answer": "weekday mornings before work",
+    "accept": [
+      [
+        "weekday",
+        "morning"
+      ]
+    ],
+    "reject": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4062
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q13",
+    "type": "previous_value",
+    "question": "Which days did I used to go to the gym?",
+    "answer": "Tuesdays, Thursdays and Saturdays",
+    "accept": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "reject": [
+      [
+        "weekday",
+        "morning"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        92
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q14",
+    "type": "current_value",
+    "question": "What is my monthly grocery budget now?",
+    "answer": "$600",
+    "accept": [
+      [
+        "$600"
+      ]
+    ],
+    "reject": [
+      [
+        "$520"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5390
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q15",
+    "type": "previous_value",
+    "question": "What was my grocery budget before I raised it?",
+    "answer": "$520",
+    "accept": [
+      [
+        "$520"
+      ]
+    ],
+    "reject": [
+      [
+        "$600"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen08",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        874
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q16",
+    "type": "current_value",
+    "question": "What pets do I have?",
+    "answer": "a cat named Mochi and a dog named Rufus",
+    "accept": [
+      [
+        "Mochi",
+        "Rufus"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        44,
+        802
+      ],
+      [
+        2288
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q17",
+    "type": "count",
+    "question": "How many concerts have I been to?",
+    "answer": "7",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        512,
+        1060
+      ],
+      [
+        1974
+      ],
+      [
+        4020
+      ],
+      [
+        4696
+      ],
+      [
+        5616
+      ],
+      [
+        6136
+      ],
+      [
+        6486
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q18",
+    "type": "old_event",
+    "question": "Which concert did I go to around January 2024?",
+    "answer": "Hozier",
+    "accept": [
+      [
+        "Hozier"
+      ]
+    ],
+    "reject": [
+      [
+        "Thundercat"
+      ],
+      [
+        "Alvvays"
+      ],
+      [
+        "Lake Street Dive"
+      ],
+      [
+        "Waxahatchee"
+      ],
+      [
+        "Khruangbin"
+      ],
+      [
+        "The National"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen08",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        512,
+        1060
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q20",
+    "type": "old_event",
+    "question": "Which book did I finish around September 2024?",
+    "answer": "Circe",
+    "accept": [
+      [
+        "Circe"
+      ]
+    ],
+    "reject": [
+      [
+        "The Remains of the Day"
+      ],
+      [
+        "Pachinko"
+      ],
+      [
+        "Anxious People"
+      ],
+      [
+        "The Midnight Library"
+      ],
+      [
+        "The Night Circus"
+      ],
+      [
+        "A Gentleman in Moscow"
+      ],
+      [
+        "The Dispossessed"
+      ],
+      [
+        "Station Eleven"
+      ],
+      [
+        "Hamnet"
+      ],
+      [
+        "Tomorrow, and Tomorrow, and Tomorrow"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1982
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q21",
+    "type": "count",
+    "question": "How many museums have I visited?",
+    "answer": "6",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen08",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        3358
+      ],
+      [
+        3472
+      ],
+      [
+        4086
+      ],
+      [
+        4362
+      ],
+      [
+        4712
+      ],
+      [
+        5560
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q22",
+    "type": "old_event",
+    "question": "Which museum did I visit around December 2025?",
+    "answer": "the Museum of Contemporary Photography",
+    "accept": [
+      [
+        "Museum of Contemporary Photography"
+      ]
+    ],
+    "reject": [
+      [
+        "Getty Center"
+      ],
+      [
+        "Menil Collection"
+      ],
+      [
+        "Kirkland Museum"
+      ],
+      [
+        "Clyfford Still Museum"
+      ],
+      [
+        "Frist Art Museum"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        4712
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q23",
+    "type": "count",
+    "question": "How many weddings have I attended?",
+    "answer": "4",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen08",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        2072
+      ],
+      [
+        5222
+      ],
+      [
+        5382
+      ],
+      [
+        6212
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q24",
+    "type": "old_event",
+    "question": "Whose wedding did I attend around September 2024?",
+    "answer": "my friend Leo",
+    "accept": [
+      [
+        "Leo"
+      ]
+    ],
+    "reject": [
+      [
+        "Tobias"
+      ],
+      [
+        "Ingrid"
+      ],
+      [
+        "Dario"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen08",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        2072
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q25",
+    "type": "count",
+    "question": "How many races have I run?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen08",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        334
+      ],
+      [
+        1626,
+        2680
+      ],
+      [
+        2638
+      ],
+      [
+        4864,
+        6132
+      ],
+      [
+        4960
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q26",
+    "type": "old_event",
+    "question": "Which race did I run around December 2023?",
+    "answer": "the Bolder Boulder",
+    "accept": [
+      [
+        "Bolder Boulder"
+      ]
+    ],
+    "reject": [
+      [
+        "Turkey Trot 5K"
+      ],
+      [
+        "Bridge to Bridge 12K"
+      ],
+      [
+        "Colfax 10 miler"
+      ],
+      [
+        "Harvest Moon trail run"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen08",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        334
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q28",
+    "type": "old_event",
+    "question": "Where did I travel around February 2025?",
+    "answer": "Lisbon",
+    "accept": [
+      [
+        "Lisbon"
+      ]
+    ],
+    "reject": [
+      [
+        "Kyoto"
+      ],
+      [
+        "Oaxaca"
+      ],
+      [
+        "Cartagena"
+      ],
+      [
+        "Taipei"
+      ],
+      [
+        "Banff"
+      ],
+      [
+        "Edinburgh"
+      ],
+      [
+        "Santa Fe"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen08",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        3038,
+        5002
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q29",
+    "type": "count",
+    "question": "How many courses or classes have I completed?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen08",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1408
+      ],
+      [
+        1544
+      ],
+      [
+        1864
+      ],
+      [
+        4662
+      ],
+      [
+        5664
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q30",
+    "type": "old_event",
+    "question": "Which course or class did I complete around November 2025?",
+    "answer": "an intro to Bayesian statistics course",
+    "accept": [
+      [
+        "intro to Bayesian statistics"
+      ]
+    ],
+    "reject": [
+      [
+        "wilderness first aid"
+      ],
+      [
+        "sourdough"
+      ],
+      [
+        "public speaking"
+      ],
+      [
+        "pottery wheel"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        4662
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q32",
+    "type": "old_event",
+    "question": "Which plant did I get around March 2024?",
+    "answer": "a snake plant",
+    "accept": [
+      [
+        "snake plant"
+      ]
+    ],
+    "reject": [
+      [
+        "jade plant"
+      ],
+      [
+        "calathea"
+      ],
+      [
+        "string of pearls"
+      ],
+      [
+        "olive tree"
+      ],
+      [
+        "ponytail palm"
+      ],
+      [
+        "monstera"
+      ],
+      [
+        "bird of paradise"
+      ],
+      [
+        "fiddle-leaf fig"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        850
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q33",
+    "type": "count",
+    "question": "How many big purchases have I made?",
+    "answer": "6",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        414,
+        3928
+      ],
+      [
+        738
+      ],
+      [
+        890
+      ],
+      [
+        1174
+      ],
+      [
+        5832
+      ],
+      [
+        6120
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q34",
+    "type": "old_event",
+    "question": "What did I buy around May 2024?",
+    "answer": "a road bike",
+    "accept": [
+      [
+        "road bike"
+      ]
+    ],
+    "reject": [
+      [
+        "tent"
+      ],
+      [
+        "film camera"
+      ],
+      [
+        "record player"
+      ],
+      [
+        "stand mixer"
+      ],
+      [
+        "espresso grinder"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1174
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q35",
+    "type": "stated_once",
+    "question": "Which seat do I prefer on flights?",
+    "answer": "window seats",
+    "accept": [
+      [
+        "window"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen08",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        254
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q36",
+    "type": "stated_once",
+    "question": "Who is my favorite author?",
+    "answer": "Ursula K. Le Guin",
+    "accept": [
+      [
+        "Le Guin"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        496,
+        5334
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q37",
+    "type": "stated_once",
+    "question": "Which herb should you leave out of recipes for me?",
+    "answer": "cilantro",
+    "accept": [
+      [
+        "cilantro"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        842
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q38",
+    "type": "stated_once",
+    "question": "Which camera do I shoot with?",
+    "answer": "Fujifilm X-T4",
+    "accept": [
+      [
+        "X-T4"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1012
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q39",
+    "type": "stated_once",
+    "question": "What furniture style do I like?",
+    "answer": "mid-century modern",
+    "accept": [
+      [
+        "mid century"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen08",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1150
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q40",
+    "type": "stated_once",
+    "question": "How do I prefer to travel when I have the choice?",
+    "answer": "trains over flying",
+    "accept": [
+      [
+        "train"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen08",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1302
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q41",
+    "type": "stated_once",
+    "question": "Who is my vet?",
+    "answer": "Dr. Okafor",
+    "accept": [
+      [
+        "Okafor"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen08",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1762,
+        4920
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q42",
+    "type": "stated_once",
+    "question": "What do I listen to while working?",
+    "answer": "instrumental jazz",
+    "accept": [
+      [
+        "jazz"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen08",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2518
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q43",
+    "type": "stated_once",
+    "question": "What tea do I drink in the evenings?",
+    "answer": "genmaicha",
+    "accept": [
+      [
+        "genmaicha"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen08",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2990
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen08-q44",
+    "type": "stated_once",
+    "question": "Which running shoes do I use?",
+    "answer": "Saucony Ride",
+    "accept": [
+      [
+        "Saucony"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen08",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        3960
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen09-q00",
+    "type": "current_value",
+    "question": "Which city do I live in now?",
+    "answer": "Madison",
+    "accept": [
+      [
+        "Madison"
+      ]
+    ],
+    "reject": [
+      [
+        "Tucson"
+      ],
+      [
+        "Minneapolis"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5108
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q01",
+    "type": "previous_value",
+    "question": "Which city did I live in before my most recent move?",
+    "answer": "Minneapolis",
+    "accept": [
+      [
+        "Minneapolis"
+      ]
+    ],
+    "reject": [
+      [
+        "Madison"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        1598,
+        3406
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q02",
+    "type": "current_value",
+    "question": "What is my current job title and employer?",
+    "answer": "senior analyst at Oakline Robotics",
+    "accept": [
+      [
+        "senior analyst",
+        "Oakline Robotics"
+      ]
+    ],
+    "reject": [
+      [
+        "Larkspur Energy"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5672
+      ],
+      [
+        2592
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q03",
+    "type": "previous_value",
+    "question": "Where did I work before my current employer?",
+    "answer": "Larkspur Energy",
+    "accept": [
+      [
+        "Larkspur Energy"
+      ]
+    ],
+    "reject": [
+      [
+        "Oakline Robotics"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen09",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        16
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q04",
+    "type": "current_value",
+    "question": "What car do I drive now?",
+    "answer": "2023 Kia Niro",
+    "accept": [
+      [
+        "Niro"
+      ]
+    ],
+    "reject": [
+      [
+        "Kona"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3550
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q05",
+    "type": "previous_value",
+    "question": "What car did I drive before my current one?",
+    "answer": "2020 Hyundai Kona",
+    "accept": [
+      [
+        "Kona"
+      ]
+    ],
+    "reject": [
+      [
+        "Niro"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen09",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        108
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q06",
+    "type": "current_value",
+    "question": "What phone do I use now?",
+    "answer": "iPhone 15",
+    "accept": [
+      [
+        "iPhone 15"
+      ]
+    ],
+    "reject": [
+      [
+        "OnePlus 11"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3510
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q07",
+    "type": "previous_value",
+    "question": "What phone did I have before my current one?",
+    "answer": "OnePlus 11",
+    "accept": [
+      [
+        "OnePlus 11"
+      ]
+    ],
+    "reject": [
+      [
+        "iPhone 15"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        336
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q08",
+    "type": "current_value",
+    "question": "What is my usual coffee order these days?",
+    "answer": "black pour-over coffee",
+    "accept": [
+      [
+        "pour over"
+      ]
+    ],
+    "reject": [
+      [
+        "cortado"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4686,
+        5738
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q09",
+    "type": "previous_value",
+    "question": "What did I used to order before I changed my coffee habit?",
+    "answer": "cortados",
+    "accept": [
+      [
+        "cortado"
+      ]
+    ],
+    "reject": [
+      [
+        "pour over"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen09",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        402,
+        2842
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q10",
+    "type": "current_value",
+    "question": "Which language am I learning now?",
+    "answer": "German",
+    "accept": [
+      [
+        "German"
+      ]
+    ],
+    "reject": [
+      [
+        "Italian"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4816
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q11",
+    "type": "previous_value",
+    "question": "Which language was I learning before I switched?",
+    "answer": "Italian",
+    "accept": [
+      [
+        "Italian"
+      ]
+    ],
+    "reject": [
+      [
+        "German"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        676,
+        3708
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q12",
+    "type": "current_value",
+    "question": "Which days do I go to the gym now?",
+    "answer": "Tuesdays, Thursdays and Saturdays",
+    "accept": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "reject": [
+      [
+        "monday",
+        "wednesday",
+        "friday"
+      ],
+      [
+        "mon",
+        "wed",
+        "fri"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3526
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q13",
+    "type": "previous_value",
+    "question": "Which days did I used to go to the gym?",
+    "answer": "Mondays, Wednesdays and Fridays",
+    "accept": [
+      [
+        "monday",
+        "wednesday",
+        "friday"
+      ],
+      [
+        "mon",
+        "wed",
+        "fri"
+      ]
+    ],
+    "reject": [
+      [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        8
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q14",
+    "type": "current_value",
+    "question": "What is my monthly grocery budget now?",
+    "answer": "$380",
+    "accept": [
+      [
+        "$380"
+      ]
+    ],
+    "reject": [
+      [
+        "$600"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5504
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q15",
+    "type": "previous_value",
+    "question": "What was my grocery budget before I raised it?",
+    "answer": "$600",
+    "accept": [
+      [
+        "$600"
+      ]
+    ],
+    "reject": [
+      [
+        "$380"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen09",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        862
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q16",
+    "type": "current_value",
+    "question": "What pets do I have?",
+    "answer": "a cat named Wren and a dog named Pepper",
+    "accept": [
+      [
+        "Wren",
+        "Pepper"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen09",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        140
+      ],
+      [
+        2138,
+        5190
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q18",
+    "type": "old_event",
+    "question": "Which concert did I go to around June 2024?",
+    "answer": "Khruangbin",
+    "accept": [
+      [
+        "Khruangbin"
+      ]
+    ],
+    "reject": [
+      [
+        "Vampire Weekend"
+      ],
+      [
+        "Waxahatchee"
+      ],
+      [
+        "Fleet Foxes"
+      ],
+      [
+        "Lake Street Dive"
+      ],
+      [
+        "Caroline Polachek"
+      ],
+      [
+        "Mitski"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen09",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1310
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q19",
+    "type": "count",
+    "question": "How many books have I finished?",
+    "answer": "11",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen09",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        344
+      ],
+      [
+        1286,
+        2576
+      ],
+      [
+        1912
+      ],
+      [
+        2236
+      ],
+      [
+        2252
+      ],
+      [
+        3158
+      ],
+      [
+        3240
+      ],
+      [
+        3518,
+        6268
+      ],
+      [
+        4936
+      ],
+      [
+        5198
+      ],
+      [
+        5826
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q20",
+    "type": "old_event",
+    "question": "Which book did I finish around December 2023?",
+    "answer": "Braiding Sweetgrass",
+    "accept": [
+      [
+        "Braiding Sweetgrass"
+      ]
+    ],
+    "reject": [
+      [
+        "Piranesi"
+      ],
+      [
+        "Station Eleven"
+      ],
+      [
+        "Cloud Cuckoo Land"
+      ],
+      [
+        "Project Hail Mary"
+      ],
+      [
+        "Demon Copperhead"
+      ],
+      [
+        "The Night Circus"
+      ],
+      [
+        "Circe"
+      ],
+      [
+        "The Midnight Library"
+      ],
+      [
+        "A Gentleman in Moscow"
+      ],
+      [
+        "Tomorrow, and Tomorrow, and Tomorrow"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen09",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        344
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q21",
+    "type": "count",
+    "question": "How many museums have I visited?",
+    "answer": "6",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        180
+      ],
+      [
+        1718,
+        2600
+      ],
+      [
+        2982
+      ],
+      [
+        3574
+      ],
+      [
+        4636
+      ],
+      [
+        6250
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q22",
+    "type": "old_event",
+    "question": "Which museum did I visit around December 2023?",
+    "answer": "the Kirkland Museum",
+    "accept": [
+      [
+        "Kirkland Museum"
+      ]
+    ],
+    "reject": [
+      [
+        "Whitney"
+      ],
+      [
+        "Museum of Flight"
+      ],
+      [
+        "Menil Collection"
+      ],
+      [
+        "Nasher Sculpture Center"
+      ],
+      [
+        "Museum of Contemporary Photography"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        180
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q23",
+    "type": "count",
+    "question": "How many weddings have I attended?",
+    "answer": "4",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen09",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        222
+      ],
+      [
+        2664
+      ],
+      [
+        3134
+      ],
+      [
+        5980
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q24",
+    "type": "old_event",
+    "question": "Whose wedding did I attend around December 2023?",
+    "answer": "my cousin Dario",
+    "accept": [
+      [
+        "Dario"
+      ]
+    ],
+    "reject": [
+      [
+        "Ingrid"
+      ],
+      [
+        "Noor"
+      ],
+      [
+        "Marcus"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen09",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        222
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q25",
+    "type": "count",
+    "question": "How many races have I run?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        362
+      ],
+      [
+        854
+      ],
+      [
+        1326
+      ],
+      [
+        4808,
+        6416
+      ],
+      [
+        6258
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q26",
+    "type": "old_event",
+    "question": "Which race did I run around December 2023?",
+    "answer": "the Colfax 10 miler",
+    "accept": [
+      [
+        "Colfax 10 miler"
+      ]
+    ],
+    "reject": [
+      [
+        "Bridge to Bridge 12K"
+      ],
+      [
+        "Shamrock 10K"
+      ],
+      [
+        "Hot Chocolate 15K"
+      ],
+      [
+        "Turkey Trot 5K"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        362
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q28",
+    "type": "old_event",
+    "question": "Where did I travel around July 2024?",
+    "answer": "Lisbon",
+    "accept": [
+      [
+        "Lisbon"
+      ]
+    ],
+    "reject": [
+      [
+        "Vancouver"
+      ],
+      [
+        "Oaxaca"
+      ],
+      [
+        "Charleston"
+      ],
+      [
+        "Santa Fe"
+      ],
+      [
+        "Savannah"
+      ],
+      [
+        "Montreal"
+      ],
+      [
+        "Reykjavik"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1614
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q30",
+    "type": "old_event",
+    "question": "Which course or class did I complete around December 2024?",
+    "answer": "a sourdough workshop",
+    "accept": [
+      [
+        "sourdough"
+      ]
+    ],
+    "reject": [
+      [
+        "wilderness first aid"
+      ],
+      [
+        "pottery wheel"
+      ],
+      [
+        "intro to Bayesian statistics"
+      ],
+      [
+        "beginner welding"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        2552
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q32",
+    "type": "old_event",
+    "question": "Which plant did I get around December 2023?",
+    "answer": "a bird of paradise",
+    "accept": [
+      [
+        "bird of paradise"
+      ]
+    ],
+    "reject": [
+      [
+        "Boston fern"
+      ],
+      [
+        "monstera"
+      ],
+      [
+        "ponytail palm"
+      ],
+      [
+        "pothos"
+      ],
+      [
+        "spider plant"
+      ],
+      [
+        "calathea"
+      ],
+      [
+        "snake plant"
+      ],
+      [
+        "fiddle-leaf fig"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen09",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        370
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q33",
+    "type": "count",
+    "question": "How many big purchases have I made?",
+    "answer": "6",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen09",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1214
+      ],
+      [
+        1374
+      ],
+      [
+        1590
+      ],
+      [
+        4130
+      ],
+      [
+        5924
+      ],
+      [
+        6118
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q34",
+    "type": "old_event",
+    "question": "What did I buy around September 2025?",
+    "answer": "a film camera",
+    "accept": [
+      [
+        "film camera"
+      ]
+    ],
+    "reject": [
+      [
+        "stand mixer"
+      ],
+      [
+        "record player"
+      ],
+      [
+        "road bike"
+      ],
+      [
+        "espresso grinder"
+      ],
+      [
+        "standing desk"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen09",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        4130
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q35",
+    "type": "stated_once",
+    "question": "Which seat do I prefer on flights?",
+    "answer": "window seats",
+    "accept": [
+      [
+        "window"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen09",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        354
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q36",
+    "type": "stated_once",
+    "question": "Who is my favorite author?",
+    "answer": "Ursula K. Le Guin",
+    "accept": [
+      [
+        "Le Guin"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        410
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q37",
+    "type": "stated_once",
+    "question": "Which herb should you leave out of recipes for me?",
+    "answer": "cilantro",
+    "accept": [
+      [
+        "cilantro"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen09",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        830,
+        2462
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q38",
+    "type": "stated_once",
+    "question": "Which camera do I shoot with?",
+    "answer": "Fujifilm X-T4",
+    "accept": [
+      [
+        "X-T4"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen09",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1026
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q39",
+    "type": "stated_once",
+    "question": "What furniture style do I like?",
+    "answer": "mid-century modern",
+    "accept": [
+      [
+        "mid century"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen09",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1066
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q40",
+    "type": "stated_once",
+    "question": "How do I prefer to travel when I have the choice?",
+    "answer": "trains over flying",
+    "accept": [
+      [
+        "train"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen09",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1390
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q41",
+    "type": "stated_once",
+    "question": "Who is my vet?",
+    "answer": "Dr. Okafor",
+    "accept": [
+      [
+        "Okafor"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen09",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1862
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q42",
+    "type": "stated_once",
+    "question": "What do I listen to while working?",
+    "answer": "instrumental jazz",
+    "accept": [
+      [
+        "jazz"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen09",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2316
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q43",
+    "type": "stated_once",
+    "question": "What tea do I drink in the evenings?",
+    "answer": "genmaicha",
+    "accept": [
+      [
+        "genmaicha"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen09",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        3006
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen09-q44",
+    "type": "stated_once",
+    "question": "Which running shoes do I use?",
+    "answer": "Saucony Ride",
+    "accept": [
+      [
+        "Saucony"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen09",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        3804,
+        4520
+      ]
+    ],
+    "question_date": "2026-11-02"
+  },
+  {
+    "qid": "gen1-q00",
+    "type": "current_value",
+    "question": "Which city do I live in now?",
+    "answer": "Austin",
+    "accept": [
+      [
+        "Austin"
+      ]
+    ],
+    "reject": [
+      [
+        "Spokane"
+      ],
+      [
+        "Sacramento"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen1",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4690
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q01",
+    "type": "previous_value",
+    "question": "Which city did I live in before my most recent move?",
+    "answer": "Sacramento",
+    "accept": [
+      [
+        "Sacramento"
+      ]
+    ],
+    "reject": [
+      [
+        "Austin"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen1",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        1514
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q02",
+    "type": "current_value",
+    "question": "What is my current job title and employer?",
+    "answer": "marketing specialist at Larkspur Energy",
+    "accept": [
+      [
+        "marketing specialist",
+        "Larkspur Energy"
+      ]
+    ],
+    "reject": [
+      [
+        "Oakline Robotics"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5728
+      ],
+      [
+        2938
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q03",
+    "type": "previous_value",
+    "question": "Where did I work before my current employer?",
+    "answer": "Oakline Robotics",
+    "accept": [
+      [
+        "Oakline Robotics"
+      ]
+    ],
+    "reject": [
+      [
+        "Larkspur Energy"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        32
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q04",
+    "type": "current_value",
+    "question": "What car do I drive now?",
+    "answer": "2018 Volkswagen Jetta",
+    "accept": [
+      [
+        "Jetta"
+      ]
+    ],
+    "reject": [
+      [
+        "Prius"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3230
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q05",
+    "type": "previous_value",
+    "question": "What car did I drive before my current one?",
+    "answer": "2021 Toyota Prius",
+    "accept": [
+      [
+        "Prius"
+      ]
+    ],
+    "reject": [
+      [
+        "Jetta"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        88
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q06",
+    "type": "current_value",
+    "question": "What phone do I use now?",
+    "answer": "iPhone 13",
+    "accept": [
+      [
+        "iPhone 13"
+      ]
+    ],
+    "reject": [
+      [
+        "Galaxy A54"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        2914,
+        3906
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q07",
+    "type": "previous_value",
+    "question": "What phone did I have before my current one?",
+    "answer": "Galaxy A54",
+    "accept": [
+      [
+        "Galaxy A54"
+      ]
+    ],
+    "reject": [
+      [
+        "iPhone 13"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen1",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        180,
+        1938
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q08",
+    "type": "current_value",
+    "question": "What is my usual coffee order these days?",
+    "answer": "cold brew with no sugar",
+    "accept": [
+      [
+        "cold brew"
+      ]
+    ],
+    "reject": [
+      [
+        "pour over"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4484
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q09",
+    "type": "previous_value",
+    "question": "What did I used to order before I changed my coffee habit?",
+    "answer": "black pour-over coffee",
+    "accept": [
+      [
+        "pour over"
+      ]
+    ],
+    "reject": [
+      [
+        "cold brew"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        326,
+        4140
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q10",
+    "type": "current_value",
+    "question": "Which language am I learning now?",
+    "answer": "Portuguese",
+    "accept": [
+      [
+        "Portuguese"
+      ]
+    ],
+    "reject": [
+      [
+        "Mandarin"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen1",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4914,
+        5932
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q11",
+    "type": "previous_value",
+    "question": "Which language was I learning before I switched?",
+    "answer": "Mandarin",
+    "accept": [
+      [
+        "Mandarin"
+      ]
+    ],
+    "reject": [
+      [
+        "Portuguese"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        632
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q12",
+    "type": "current_value",
+    "question": "Which days do I go to the gym now?",
+    "answer": "weekday mornings before work",
+    "accept": [
+      [
+        "weekday",
+        "morning"
+      ]
+    ],
+    "reject": [
+      [
+        "monday",
+        "wednesday",
+        "friday"
+      ],
+      [
+        "mon",
+        "wed",
+        "fri"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3800,
+        5598
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q13",
+    "type": "previous_value",
+    "question": "Which days did I used to go to the gym?",
+    "answer": "Mondays, Wednesdays and Fridays",
+    "accept": [
+      [
+        "monday",
+        "wednesday",
+        "friday"
+      ],
+      [
+        "mon",
+        "wed",
+        "fri"
+      ]
+    ],
+    "reject": [
+      [
+        "weekday",
+        "morning"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        48
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q14",
+    "type": "current_value",
+    "question": "What is my monthly grocery budget now?",
+    "answer": "$520",
+    "accept": [
+      [
+        "$520"
+      ]
+    ],
+    "reject": [
+      [
+        "$560"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen1",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5566
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q15",
+    "type": "previous_value",
+    "question": "What was my grocery budget before I raised it?",
+    "answer": "$560",
+    "accept": [
+      [
+        "$560"
+      ]
+    ],
+    "reject": [
+      [
+        "$520"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen1",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        680
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q16",
+    "type": "current_value",
+    "question": "What pets do I have?",
+    "answer": "a cat named Miso and a dog named Tilly",
+    "accept": [
+      [
+        "Miso",
+        "Tilly"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        80,
+        1108
+      ],
+      [
+        1996
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q17",
+    "type": "count",
+    "question": "How many concerts have I been to?",
+    "answer": "7",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        188
+      ],
+      [
+        1390,
+        4548
+      ],
+      [
+        3336
+      ],
+      [
+        3472,
+        4080
+      ],
+      [
+        3936
+      ],
+      [
+        5760
+      ],
+      [
+        5964
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q18",
+    "type": "old_event",
+    "question": "Which concert did I go to around December 2023?",
+    "answer": "Mitski",
+    "accept": [
+      [
+        "Mitski"
+      ]
+    ],
+    "reject": [
+      [
+        "Thundercat"
+      ],
+      [
+        "Vampire Weekend"
+      ],
+      [
+        "The National"
+      ],
+      [
+        "Lake Street Dive"
+      ],
+      [
+        "Waxahatchee"
+      ],
+      [
+        "Phoebe Bridgers"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        188
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q20",
+    "type": "old_event",
+    "question": "Which book did I finish around March 2024?",
+    "answer": "Demon Copperhead",
+    "accept": [
+      [
+        "Demon Copperhead"
+      ]
+    ],
+    "reject": [
+      [
+        "Pachinko"
+      ],
+      [
+        "Braiding Sweetgrass"
+      ],
+      [
+        "The Night Circus"
+      ],
+      [
+        "Piranesi"
+      ],
+      [
+        "Sea of Tranquility"
+      ],
+      [
+        "A Gentleman in Moscow"
+      ],
+      [
+        "Hamnet"
+      ],
+      [
+        "Circe"
+      ],
+      [
+        "Klara and the Sun"
+      ],
+      [
+        "The Vanishing Half"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        712
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q22",
+    "type": "old_event",
+    "question": "Which museum did I visit around August 2024?",
+    "answer": "the Field Museum",
+    "accept": [
+      [
+        "Field Museum"
+      ]
+    ],
+    "reject": [
+      [
+        "Museum of Flight"
+      ],
+      [
+        "Getty Center"
+      ],
+      [
+        "Clyfford Still Museum"
+      ],
+      [
+        "Kirkland Museum"
+      ],
+      [
+        "Museum of Contemporary Photography"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen1",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1882
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q23",
+    "type": "count",
+    "question": "How many weddings have I attended?",
+    "answer": "4",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen1",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        262
+      ],
+      [
+        994
+      ],
+      [
+        3692
+      ],
+      [
+        6262
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q24",
+    "type": "old_event",
+    "question": "Whose wedding did I attend around December 2023?",
+    "answer": "my friend Tobias",
+    "accept": [
+      [
+        "Tobias"
+      ]
+    ],
+    "reject": [
+      [
+        "Priya"
+      ],
+      [
+        "Leo"
+      ],
+      [
+        "Marcus"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen1",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        262
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q25",
+    "type": "count",
+    "question": "How many races have I run?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        358
+      ],
+      [
+        1310,
+        3140
+      ],
+      [
+        3328
+      ],
+      [
+        4072
+      ],
+      [
+        4762
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q26",
+    "type": "old_event",
+    "question": "Which race did I run around January 2024?",
+    "answer": "the Harvest Moon trail run",
+    "accept": [
+      [
+        "Harvest Moon trail run"
+      ]
+    ],
+    "reject": [
+      [
+        "Bolder Boulder"
+      ],
+      [
+        "Bridge to Bridge 12K"
+      ],
+      [
+        "Lakefront half marathon"
+      ],
+      [
+        "Turkey Trot 5K"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen1",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        358
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q27",
+    "type": "count",
+    "question": "How many trips have I taken?",
+    "answer": "8",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen1",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        2044
+      ],
+      [
+        2414
+      ],
+      [
+        2682
+      ],
+      [
+        3792
+      ],
+      [
+        3968
+      ],
+      [
+        4540,
+        5328
+      ],
+      [
+        4946
+      ],
+      [
+        5162
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q28",
+    "type": "old_event",
+    "question": "Where did I travel around September 2024?",
+    "answer": "Banff",
+    "accept": [
+      [
+        "Banff"
+      ]
+    ],
+    "reject": [
+      [
+        "Vancouver"
+      ],
+      [
+        "Santa Fe"
+      ],
+      [
+        "Oaxaca"
+      ],
+      [
+        "Taipei"
+      ],
+      [
+        "Halifax"
+      ],
+      [
+        "Cartagena"
+      ],
+      [
+        "Edinburgh"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen1",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        2044
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q29",
+    "type": "count",
+    "question": "How many courses or classes have I completed?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen1",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        462
+      ],
+      [
+        986
+      ],
+      [
+        1786
+      ],
+      [
+        3488
+      ],
+      [
+        6528
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q30",
+    "type": "old_event",
+    "question": "Which course or class did I complete around January 2024?",
+    "answer": "a bike repair workshop",
+    "accept": [
+      [
+        "bike repair"
+      ]
+    ],
+    "reject": [
+      [
+        "pottery wheel"
+      ],
+      [
+        "sourdough"
+      ],
+      [
+        "public speaking"
+      ],
+      [
+        "SQL window functions"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        462
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q31",
+    "type": "count",
+    "question": "How many plants have I gotten?",
+    "answer": "9",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        350
+      ],
+      [
+        518
+      ],
+      [
+        736
+      ],
+      [
+        1326,
+        5664
+      ],
+      [
+        1866
+      ],
+      [
+        2978
+      ],
+      [
+        3098,
+        6470
+      ],
+      [
+        4472
+      ],
+      [
+        6504
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q32",
+    "type": "old_event",
+    "question": "Which plant did I get around June 2024?",
+    "answer": "a peace lily",
+    "accept": [
+      [
+        "peace lily"
+      ]
+    ],
+    "reject": [
+      [
+        "olive tree"
+      ],
+      [
+        "jade plant"
+      ],
+      [
+        "rubber tree"
+      ],
+      [
+        "string of pearls"
+      ],
+      [
+        "spider plant"
+      ],
+      [
+        "Boston fern"
+      ],
+      [
+        "ZZ plant"
+      ],
+      [
+        "pothos"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen1",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1326,
+        5664
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q34",
+    "type": "old_event",
+    "question": "What did I buy around February 2024?",
+    "answer": "a sewing machine",
+    "accept": [
+      [
+        "sewing machine"
+      ]
+    ],
+    "reject": [
+      [
+        "stand mixer"
+      ],
+      [
+        "kayak"
+      ],
+      [
+        "Dutch oven"
+      ],
+      [
+        "mechanical keyboard"
+      ],
+      [
+        "tent"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen1",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        616
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q35",
+    "type": "stated_once",
+    "question": "Which seat do I prefer on flights?",
+    "answer": "window seats",
+    "accept": [
+      [
+        "window"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        246
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q36",
+    "type": "stated_once",
+    "question": "Who is my favorite author?",
+    "answer": "Ursula K. Le Guin",
+    "accept": [
+      [
+        "Le Guin"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        406
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q37",
+    "type": "stated_once",
+    "question": "Which herb should you leave out of recipes for me?",
+    "answer": "cilantro",
+    "accept": [
+      [
+        "cilantro"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen1",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        816
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q38",
+    "type": "stated_once",
+    "question": "Which camera do I shoot with?",
+    "answer": "Fujifilm X-T4",
+    "accept": [
+      [
+        "X-T4"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1044,
+        2462
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q39",
+    "type": "stated_once",
+    "question": "What furniture style do I like?",
+    "answer": "mid-century modern",
+    "accept": [
+      [
+        "mid century"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen1",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1214
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q40",
+    "type": "stated_once",
+    "question": "How do I prefer to travel when I have the choice?",
+    "answer": "trains over flying",
+    "accept": [
+      [
+        "train"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen1",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1366
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q41",
+    "type": "stated_once",
+    "question": "Who is my vet?",
+    "answer": "Dr. Okafor",
+    "accept": [
+      [
+        "Okafor"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1858
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q42",
+    "type": "stated_once",
+    "question": "What do I listen to while working?",
+    "answer": "instrumental jazz",
+    "accept": [
+      [
+        "jazz"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen1",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2364
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q43",
+    "type": "stated_once",
+    "question": "What tea do I drink in the evenings?",
+    "answer": "genmaicha",
+    "accept": [
+      [
+        "genmaicha"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen1",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2930,
+        5940
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen1-q44",
+    "type": "stated_once",
+    "question": "Which running shoes do I use?",
+    "answer": "Saucony Ride",
+    "accept": [
+      [
+        "Saucony"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen1",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        3880
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q00",
+    "type": "current_value",
+    "question": "Which city do I live in now?",
+    "answer": "Portland",
+    "accept": [
+      [
+        "Portland"
+      ]
+    ],
+    "reject": [
+      [
+        "Providence"
+      ],
+      [
+        "Chicago"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5106,
+        5532
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q01",
+    "type": "previous_value",
+    "question": "Which city did I live in before my most recent move?",
+    "answer": "Chicago",
+    "accept": [
+      [
+        "Chicago"
+      ]
+    ],
+    "reject": [
+      [
+        "Portland"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        1886
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q02",
+    "type": "current_value",
+    "question": "What is my current job title and employer?",
+    "answer": "analytics manager at Tidewater Bank",
+    "accept": [
+      [
+        "analytics manager",
+        "Tidewater Bank"
+      ]
+    ],
+    "reject": [
+      [
+        "Fernhill Media"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5604
+      ],
+      [
+        2546
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q03",
+    "type": "previous_value",
+    "question": "Where did I work before my current employer?",
+    "answer": "Fernhill Media",
+    "accept": [
+      [
+        "Fernhill Media"
+      ]
+    ],
+    "reject": [
+      [
+        "Tidewater Bank"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        104,
+        512
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q04",
+    "type": "current_value",
+    "question": "What car do I drive now?",
+    "answer": "2022 Subaru Outback",
+    "accept": [
+      [
+        "Outback"
+      ]
+    ],
+    "reject": [
+      [
+        "Civic"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3254
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q05",
+    "type": "previous_value",
+    "question": "What car did I drive before my current one?",
+    "answer": "2015 Honda Civic",
+    "accept": [
+      [
+        "Civic"
+      ]
+    ],
+    "reject": [
+      [
+        "Outback"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        88
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q06",
+    "type": "current_value",
+    "question": "What phone do I use now?",
+    "answer": "iPhone 15",
+    "accept": [
+      [
+        "iPhone 15"
+      ]
+    ],
+    "reject": [
+      [
+        "Pixel 8"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3726
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q07",
+    "type": "previous_value",
+    "question": "What phone did I have before my current one?",
+    "answer": "Pixel 8",
+    "accept": [
+      [
+        "Pixel 8"
+      ]
+    ],
+    "reject": [
+      [
+        "iPhone 15"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        208
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q08",
+    "type": "current_value",
+    "question": "What is my usual coffee order these days?",
+    "answer": "oat-milk lattes",
+    "accept": [
+      [
+        "oat",
+        "latte"
+      ]
+    ],
+    "reject": [
+      [
+        "pour over"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        4420
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q09",
+    "type": "previous_value",
+    "question": "What did I used to order before I changed my coffee habit?",
+    "answer": "black pour-over coffee",
+    "accept": [
+      [
+        "pour over"
+      ]
+    ],
+    "reject": [
+      [
+        "oat",
+        "latte"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        424
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q10",
+    "type": "current_value",
+    "question": "Which language am I learning now?",
+    "answer": "Italian",
+    "accept": [
+      [
+        "Italian"
+      ]
+    ],
+    "reject": [
+      [
+        "Mandarin"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5090,
+        5668
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q11",
+    "type": "previous_value",
+    "question": "Which language was I learning before I switched?",
+    "answer": "Mandarin",
+    "accept": [
+      [
+        "Mandarin"
+      ]
+    ],
+    "reject": [
+      [
+        "Italian"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        544
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q12",
+    "type": "current_value",
+    "question": "Which days do I go to the gym now?",
+    "answer": "Mondays, Wednesdays and Fridays",
+    "accept": [
+      [
+        "monday",
+        "wednesday",
+        "friday"
+      ],
+      [
+        "mon",
+        "wed",
+        "fri"
+      ]
+    ],
+    "reject": [
+      [
+        "weekday",
+        "morning"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        3590
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q13",
+    "type": "previous_value",
+    "question": "Which days did I used to go to the gym?",
+    "answer": "weekday mornings before work",
+    "accept": [
+      [
+        "weekday",
+        "morning"
+      ]
+    ],
+    "reject": [
+      [
+        "monday",
+        "wednesday",
+        "friday"
+      ],
+      [
+        "mon",
+        "wed",
+        "fri"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        112
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q14",
+    "type": "current_value",
+    "question": "What is my monthly grocery budget now?",
+    "answer": "$600",
+    "accept": [
+      [
+        "$600"
+      ]
+    ],
+    "reject": [
+      [
+        "$380"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        5050,
+        5678
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q15",
+    "type": "previous_value",
+    "question": "What was my grocery budget before I raised it?",
+    "answer": "$380",
+    "accept": [
+      [
+        "$380"
+      ]
+    ],
+    "reject": [
+      [
+        "$600"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "prior value",
+    "evidence_turn_groups": [
+      [
+        914
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q16",
+    "type": "current_value",
+    "question": "What pets do I have?",
+    "answer": "a cat named Otis and a dog named Banjo",
+    "accept": [
+      [
+        "Otis",
+        "Banjo"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen10",
+    "category": "current value",
+    "evidence_turn_groups": [
+      [
+        120
+      ],
+      [
+        2394
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q17",
+    "type": "count",
+    "question": "How many concerts have I been to?",
+    "answer": "7",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen10",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        2048,
+        3160
+      ],
+      [
+        2932
+      ],
+      [
+        3046
+      ],
+      [
+        3246
+      ],
+      [
+        4228
+      ],
+      [
+        4356
+      ],
+      [
+        5406
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q18",
+    "type": "old_event",
+    "question": "Which concert did I go to around September 2024?",
+    "answer": "Big Thief",
+    "accept": [
+      [
+        "Big Thief"
+      ]
+    ],
+    "reject": [
+      [
+        "Sylvan Esso"
+      ],
+      [
+        "Vampire Weekend"
+      ],
+      [
+        "Khruangbin"
+      ],
+      [
+        "Waxahatchee"
+      ],
+      [
+        "Hozier"
+      ],
+      [
+        "Phoebe Bridgers"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        2048,
+        3160
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q20",
+    "type": "old_event",
+    "question": "Which book did I finish around July 2024?",
+    "answer": "The Fifth Season",
+    "accept": [
+      [
+        "The Fifth Season"
+      ]
+    ],
+    "reject": [
+      [
+        "Circe"
+      ],
+      [
+        "The Overstory"
+      ],
+      [
+        "Klara and the Sun"
+      ],
+      [
+        "Demon Copperhead"
+      ],
+      [
+        "Lessons in Chemistry"
+      ],
+      [
+        "Anxious People"
+      ],
+      [
+        "Station Eleven"
+      ],
+      [
+        "The Dispossessed"
+      ],
+      [
+        "The Remains of the Day"
+      ],
+      [
+        "Hamnet"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1578,
+        6006
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q21",
+    "type": "count",
+    "question": "How many museums have I visited?",
+    "answer": "6",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        240
+      ],
+      [
+        1398
+      ],
+      [
+        2112,
+        6278
+      ],
+      [
+        3352
+      ],
+      [
+        5652
+      ],
+      [
+        6060
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q22",
+    "type": "old_event",
+    "question": "Which museum did I visit around December 2023?",
+    "answer": "the Walker Art Center",
+    "accept": [
+      [
+        "Walker Art Center"
+      ]
+    ],
+    "reject": [
+      [
+        "Museum of Flight"
+      ],
+      [
+        "Field Museum"
+      ],
+      [
+        "Getty Center"
+      ],
+      [
+        "Frist Art Museum"
+      ],
+      [
+        "Clyfford Still Museum"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        240
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q23",
+    "type": "count",
+    "question": "How many weddings have I attended?",
+    "answer": "4",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        248
+      ],
+      [
+        3126,
+        5940
+      ],
+      [
+        4220
+      ],
+      [
+        5470
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q24",
+    "type": "old_event",
+    "question": "Whose wedding did I attend around December 2023?",
+    "answer": "my friend Leo",
+    "accept": [
+      [
+        "Leo"
+      ]
+    ],
+    "reject": [
+      [
+        "Tobias"
+      ],
+      [
+        "Marcus"
+      ],
+      [
+        "Noor"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        248
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q25",
+    "type": "count",
+    "question": "How many races have I run?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen10",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        1860
+      ],
+      [
+        2338
+      ],
+      [
+        2998
+      ],
+      [
+        5462
+      ],
+      [
+        5972
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q26",
+    "type": "old_event",
+    "question": "Which race did I run around August 2024?",
+    "answer": "the Founders Day 5K",
+    "accept": [
+      [
+        "Founders Day 5K"
+      ]
+    ],
+    "reject": [
+      [
+        "Bolder Boulder"
+      ],
+      [
+        "Turkey Trot 5K"
+      ],
+      [
+        "Lakefront half marathon"
+      ],
+      [
+        "Colfax 10 miler"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1860
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q28",
+    "type": "old_event",
+    "question": "Where did I travel around December 2023?",
+    "answer": "Montreal",
+    "accept": [
+      [
+        "Montreal"
+      ]
+    ],
+    "reject": [
+      [
+        "Kyoto"
+      ],
+      [
+        "Zion"
+      ],
+      [
+        "Lisbon"
+      ],
+      [
+        "Vancouver"
+      ],
+      [
+        "Santa Fe"
+      ],
+      [
+        "Banff"
+      ],
+      [
+        "Reykjavik"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        232
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q29",
+    "type": "count",
+    "question": "How many courses or classes have I completed?",
+    "answer": "5",
+    "accept": [],
+    "reject": [],
+    "split": "open",
+    "customer": "gen10",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        690
+      ],
+      [
+        2346
+      ],
+      [
+        2514
+      ],
+      [
+        3734
+      ],
+      [
+        3792
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q30",
+    "type": "old_event",
+    "question": "Which course or class did I complete around March 2024?",
+    "answer": "a wilderness first aid class",
+    "accept": [
+      [
+        "wilderness first aid"
+      ]
+    ],
+    "reject": [
+      [
+        "intro to Bayesian statistics"
+      ],
+      [
+        "beginner welding"
+      ],
+      [
+        "watercolor"
+      ],
+      [
+        "Figma basics"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        690
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q32",
+    "type": "old_event",
+    "question": "Which plant did I get around April 2024?",
+    "answer": "a ponytail palm",
+    "accept": [
+      [
+        "ponytail palm"
+      ]
+    ],
+    "reject": [
+      [
+        "monstera"
+      ],
+      [
+        "Boston fern"
+      ],
+      [
+        "fiddle-leaf fig"
+      ],
+      [
+        "olive tree"
+      ],
+      [
+        "pothos"
+      ],
+      [
+        "jade plant"
+      ],
+      [
+        "spider plant"
+      ],
+      [
+        "calathea"
+      ]
+    ],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        1034
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q33",
+    "type": "count",
+    "question": "How many big purchases have I made?",
+    "answer": "6",
+    "accept": [],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "count",
+    "evidence_turn_groups": [
+      [
+        2218,
+        5172
+      ],
+      [
+        2474
+      ],
+      [
+        2730,
+        6474
+      ],
+      [
+        4636
+      ],
+      [
+        5636
+      ],
+      [
+        5988
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q34",
+    "type": "old_event",
+    "question": "What did I buy around November 2025?",
+    "answer": "a film camera",
+    "accept": [
+      [
+        "film camera"
+      ]
+    ],
+    "reject": [
+      [
+        "stand mixer"
+      ],
+      [
+        "espresso grinder"
+      ],
+      [
+        "standing desk"
+      ],
+      [
+        "Dutch oven"
+      ],
+      [
+        "headphones"
+      ]
+    ],
+    "split": "open",
+    "customer": "gen10",
+    "category": "old single event",
+    "evidence_turn_groups": [
+      [
+        4636
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q35",
+    "type": "stated_once",
+    "question": "Which seat do I prefer on flights?",
+    "answer": "window seats",
+    "accept": [
+      [
+        "window"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        224
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q36",
+    "type": "stated_once",
+    "question": "Who is my favorite author?",
+    "answer": "Ursula K. Le Guin",
+    "accept": [
+      [
+        "Le Guin"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen10",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        408,
+        3574
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q37",
+    "type": "stated_once",
+    "question": "Which herb should you leave out of recipes for me?",
+    "answer": "cilantro",
+    "accept": [
+      [
+        "cilantro"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        814
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q38",
+    "type": "stated_once",
+    "question": "Which camera do I shoot with?",
+    "answer": "Fujifilm X-T4",
+    "accept": [
+      [
+        "X-T4"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1026
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q39",
+    "type": "stated_once",
+    "question": "What furniture style do I like?",
+    "answer": "mid-century modern",
+    "accept": [
+      [
+        "mid century"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1188,
+        6402
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q40",
+    "type": "stated_once",
+    "question": "How do I prefer to travel when I have the choice?",
+    "answer": "trains over flying",
+    "accept": [
+      [
+        "train"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1472
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q41",
+    "type": "stated_once",
+    "question": "Who is my vet?",
+    "answer": "Dr. Okafor",
+    "accept": [
+      [
+        "Okafor"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen10",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        1852
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q42",
+    "type": "stated_once",
+    "question": "What do I listen to while working?",
+    "answer": "instrumental jazz",
+    "accept": [
+      [
+        "jazz"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen10",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2506,
+        6244
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q43",
+    "type": "stated_once",
+    "question": "What tea do I drink in the evenings?",
+    "answer": "genmaicha",
+    "accept": [
+      [
+        "genmaicha"
+      ]
+    ],
+    "reject": [],
+    "split": "sealed",
+    "customer": "gen10",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        2966,
+        3922
+      ]
+    ],
+    "question_date": "2026-11-03"
+  },
+  {
+    "qid": "gen10-q44",
+    "type": "stated_once",
+    "question": "Which running shoes do I use?",
+    "answer": "Saucony Ride",
+    "accept": [
+      [
+        "Saucony"
+      ]
+    ],
+    "reject": [],
+    "split": "open",
+    "customer": "gen10",
+    "category": "preference or stated once",
+    "evidence_turn_groups": [
+      [
+        4098
+      ]
+    ],
+    "question_date": "2026-11-03"
+  }
+]
