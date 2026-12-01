@@ -1,0 +1,262 @@
+[
+  {
+    "qid": "holdv2-01-q29",
+    "customer": "holdv2-01",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-02-q21",
+    "customer": "holdv2-02",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-02-q23",
+    "customer": "holdv2-02",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-02-q27",
+    "customer": "holdv2-02",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "holdv2-02-q33",
+    "customer": "holdv2-02",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-03-q19",
+    "customer": "holdv2-03",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-03-q23",
+    "customer": "holdv2-03",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-03-q27",
+    "customer": "holdv2-03",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-03-q29",
+    "customer": "holdv2-03",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-03-q31",
+    "customer": "holdv2-03",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-04-q12",
+    "customer": "holdv2-04",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "holdv2-04-q13",
+    "customer": "holdv2-04",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "holdv2-04-q19",
+    "customer": "holdv2-04",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-04-q21",
+    "customer": "holdv2-04",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-04-q23",
+    "customer": "holdv2-04",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "holdv2-04-q27",
+    "customer": "holdv2-04",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-04-q31",
+    "customer": "holdv2-04",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-04-q33",
+    "customer": "holdv2-04",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-05-q19",
+    "customer": "holdv2-05",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-05-q21",
+    "customer": "holdv2-05",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-05-q23",
+    "customer": "holdv2-05",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-05-q25",
+    "customer": "holdv2-05",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-05-q31",
+    "customer": "holdv2-05",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-05-q32",
+    "customer": "holdv2-05",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-05-q41",
+    "customer": "holdv2-05",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "holdv2-06-q17",
+    "customer": "holdv2-06",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "holdv2-06-q19",
+    "customer": "holdv2-06",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-06-q21",
+    "customer": "holdv2-06",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-06-q22",
+    "customer": "holdv2-06",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-06-q27",
+    "customer": "holdv2-06",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-06-q31",
+    "customer": "holdv2-06",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-06-q32",
+    "customer": "holdv2-06",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-07-q21",
+    "customer": "holdv2-07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-07-q25",
+    "customer": "holdv2-07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-07-q26",
+    "customer": "holdv2-07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-07-q29",
+    "customer": "holdv2-07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-07-q31",
+    "customer": "holdv2-07",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit. A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "holdv2-08-q23",
+    "customer": "holdv2-08",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-08-q24",
+    "customer": "holdv2-08",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-08-q25",
+    "customer": "holdv2-08",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-08-q29",
+    "customer": "holdv2-08",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-09-q19",
+    "customer": "holdv2-09",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-09-q20",
+    "customer": "holdv2-09",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-09-q21",
+    "customer": "holdv2-09",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-09-q27",
+    "customer": "holdv2-09",
+    "reason": "A designated evidence turn failed validation or was missing."
+  },
+  {
+    "qid": "holdv2-09-q31",
+    "customer": "holdv2-09",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-10-q17",
+    "customer": "holdv2-10",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-10-q25",
+    "customer": "holdv2-10",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-10-q27",
+    "customer": "holdv2-10",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-10-q31",
+    "customer": "holdv2-10",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-10-q33",
+    "customer": "holdv2-10",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  },
+  {
+    "qid": "holdv2-10-q34",
+    "customer": "holdv2-10",
+    "reason": "An evidence re-mention did not pass the answer-equivalence audit."
+  }
+]

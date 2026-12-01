@@ -1,0 +1,58 @@
+# Years Later — a long-history memory benchmark
+
+Years Later evaluates whether a conversational assistant can find the specific evidence it needs across three years of synthetic customer histories. Questions cover current values, prior values, counts, old single events, and preferences or facts stated once.
+
+## Datasets
+
+| Set | Customers | Scored questions | Excluded at audit | Use in the paper |
+|---|---:|---:|---:|---|
+| practice | 9 | 367 | 38 | Development and diagnostics |
+| fresh-v1 | 10 | 396 | 54 | Original unseen-customer comparison |
+| fresh-v2 | 10 | 398 | 52 | Originally sealed for a separate comparison, opened and later reused for development |
+
+Each customer JSONL file contains the full conversation, one session per line, with the session date and all turns. Turn IDs are zero-based within a customer and follow source conversation order. Each set's `questions.json` contains the question, category, reference answer, scorer alternatives, and evidence turn groups. IDs within a group are alternative source turns for that piece of evidence. An item can require several groups. `exclusions.json` lists the original audit exclusions and reasons. `data/practice/flags.json` lists five ambiguous count questions and 15 possible filler contamination cases. Flagged questions remain scored.
+
+## Re-score the included answers offline
+
+Python 3, standard library only.
+
+```sh
+python3 score_answers_v3r.py data/practice/questions.json reference/practice-r9k.jsonl --split all
+```
+
+The scorer counts only `correct`. Value questions use accepted aliases and distinguish answers that also mention a rejected value. Count questions use the first eligible number. Missing answers count as incorrect. Use `--split all` to include every scored question in the selected file.
+
+## Run R-9k or E1
+
+Node.js 20+ is required. Install the pinned tokenizer with `npm install` and set `BENCH_GATEWAY_TOKEN` in your shell using your own Vercel AI Gateway credential. The following commands send synthetic turns and questions to the provider and may incur costs. The runner creates a new output file per run.
+
+```sh
+node run-baseline.cjs practice r9k practice-r9k-run.jsonl --run
+node run-baseline.cjs practice e1 practice-e1-run.jsonl --run
+python3 score_answers_v3r.py data/practice/questions.json practice-e1-run.jsonl --split all
+```
+
+Both conditions embed each trimmed user turn and the question independently. R-9k uses `text-embedding-3-small` (1,536 dimensions), and E1 uses `text-embedding-3-large` (3,072 dimensions). They rank by inner product, break ties by source order, and take up to 160 turns within a 9,000-token budget. Selected turns are returned to source order. The saved reference answer prompt includes the selected turns' source dates. Embedding input is the turn text alone. Both use GPT-4.1 mini at temperature 0 with a 200-token output limit and the same system prompt. New provider responses can differ.
+
+The runner performs one repeat per invocation. The reported fresh-v2 R-9k score uses three runs. To reproduce that aggregation, use three distinct output files, grade each independently, and count a question correct if at least two runs are graded `correct`.
+
+## Reference scores
+
+| Set | Condition | Correct | Accuracy |
+|---|---|---:|---:|
+| practice | R-9k | 240/367 | 65.4% |
+| practice | E1 | 263/367 | 71.7% |
+| fresh-v2 | R-9k, three-run majority | 279/398 | 70.1% |
+| fresh-v1 | G, gold evidence only | 360/396 | 90.9% |
+
+G gives only the annotated evidence to the answer model. The G score is a reference measurement. The runnable conditions provided here are R-9k and E1.
+
+## Limitations
+
+These are LLM-generated synthetic English conversations. Some filler turns contain plausible facts missing from or conflicting with the generator's reference record. The flags identify reviewed candidates and do not establish causal effects. The counting rubric also leaves some scope questions unresolved. Results characterize these datasets and settings. Once a set has been opened or used for tuning, treat it as development data for that method.
+
+## Citation and licenses
+
+Belcore Research (Terracore). *The Evidence Was at Rank 500: A Preregistered Diagnosis of AI Memory over Three-Year Customer Histories*. Zenodo. [10.5281/zenodo.24699845](https://doi.org/10.5281/zenodo.24699845).
+
+Dataset files, reference outputs, and reference scores are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code is licensed under the MIT License in `LICENSE-CODE`. Attribute Belcore Research (Terracore) and cite the paper for reuse of the data. See `LICENSE-DATA` for the scope. Verify the shipped files from the package root with `shasum -a 256 -c CHECKSUMS.txt`.
