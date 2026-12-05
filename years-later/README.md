@@ -12,6 +12,38 @@ Years Later evaluates whether a conversational assistant can find the specific e
 
 Each customer JSONL file contains the full conversation, one session per line, with the session date and all turns. Turn IDs are zero-based within a customer and follow source conversation order. Each set's `questions.json` contains the question, category, reference answer, scorer alternatives, and evidence turn groups. IDs within a group are alternative source turns for that piece of evidence. An item can require several groups. `exclusions.json` lists the original audit exclusions and reasons. `data/practice/flags.json` lists five ambiguous count questions and 15 possible filler contamination cases. Flagged questions remain scored.
 
+## Run it on your own memory system
+
+You need Node.js 20+ and Python 3. Nothing to install.
+
+1. **Check the harness (free).** The built-in adapter answers "unknown" to everything.
+   ```sh
+   node quickstart/run.cjs practice --customers gen02
+   python3 quickstart/score_runs.py practice quickstart/answers-unknown-practice-r1.jsonl
+   ```
+2. **Connect your system.** Copy [`quickstart/adapter.cjs`](quickstart/adapter.cjs) and fill in three functions: `reset` (empty memory for one customer), `ingest` (called once per session, oldest first, with the session date and turns) and `answer` (returns a short answer, or "unknown"). Your adapter sees only the conversations, the question and the date the question is asked. It never sees the reference answers or the evidence labels.
+3. **Count, then run.** `--dry-run` prints the sessions, turns and answer calls without calling anything, so you can estimate your own cost first.
+   ```sh
+   node quickstart/run.cjs practice --adapter ./my-adapter.cjs --dry-run
+   node quickstart/run.cjs practice --adapter ./my-adapter.cjs --runs 3
+   python3 quickstart/score_runs.py practice quickstart/answers-*-practice-r*.jsonl
+   ```
+   Each run writes its own file and never overwrites one. With three runs, a question counts as correct when at least two runs are correct, the same rule as the reference fresh-v2 score.
+
+Use `practice` while you build. Run `fresh-v1` or `fresh-v2` once, at the end, and report that number: once you tune on a set, it becomes development data for you.
+
+## Results from other systems
+
+Open a [Years Later results issue](../../../issues/new?template=submit-years-later.yml) with every answers file you scored. We re-score them with the scorer below, with no model calls, and add the result here with your system name and version, whatever the score.
+
+| System | Version | Set | Correct | Runs | Submitted by | Re-scored |
+|---|---|---|---:|---:|---|---|
+| R-9k reference (this repository) | text-embedding-3-small, gpt-4.1-mini | practice | 240/367 | 1 | maintainers | yes |
+| R-9k reference (this repository) | text-embedding-3-small, gpt-4.1-mini | fresh-v2 | 279/398 | 3 | maintainers | reported in the paper; answer files not included |
+| *(yours here)* | | | | | | |
+
+Results are self-run by each submitter on their own setup. They show how a system did on this data, not a ranking of products.
+
 ## Re-score the included answers offline
 
 Python 3, standard library only.
