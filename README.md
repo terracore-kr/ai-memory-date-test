@@ -2,7 +2,7 @@
 
 **Created and maintained by [belcore](https://belcore.xyz) (Terracore).** Paper: [Remembering When: A Preregistered Test of Dates in AI Memory Systems](paper/remembering-when-v1.pdf) (technical report v1, November 2026). If you use this test, please [cite it](#citation).
 
-> **New (December 2026): [Years Later](years-later/), a three-year memory test.** 29 synthetic customers, three years of history each (thousands of turns per customer), 1,161 questions about current values, prior values, counts and old events. Full conversations, questions, scorer and baseline scores are in [`years-later/`](years-later/). Paper: [The Evidence Was at Rank 500](https://doi.org/10.5281/zenodo.24699845).
+> **New (December 2026): [Years Later](years-later/), a three-year memory test.** 29 synthetic customers, three years of history each (thousands of turns per customer), 1,161 questions about current values, prior values, counts and old events. Full conversations, questions, scorer and baseline scores are in [`years-later/`](years-later/). Paper: [The Evidence Was at Rank 500](https://doi.org/10.5281/zenodo.24699845). **[Run it on your own memory system](years-later/README.md#run-it-on-your-own-memory-system)** with three functions, and [submit your answers](../../issues/new?template=submit-years-later.yml) to be re-scored and listed.
 
 Does an AI memory system remember when something was said, not just what?
 

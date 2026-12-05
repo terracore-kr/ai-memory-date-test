@@ -1,0 +1,67 @@
+name: Submit Years Later results
+description: Share a score from running Years Later (three-year histories) on your own memory system.
+title: "[years-later] <system name and version> on <set>"
+labels: ["results", "years-later"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for running Years Later. Please attach every answers file you scored.
+        We re-score them with the published scorer (no model calls) and add the result to the table in `years-later/README.md`, whatever the score.
+  - type: dropdown
+    id: set
+    attributes:
+      label: Set
+      options:
+        - practice
+        - fresh-v1
+        - fresh-v2
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Memory system and version
+      placeholder: e.g. my-memory 0.3.1 (self-hosted)
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Answer model
+      placeholder: e.g. gpt-4.1-mini, temperature 0
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: How the adapter works
+      description: What was stored per session, whether session dates were kept, how many records or tokens were shown per question.
+    validations:
+      required: true
+  - type: textarea
+    id: scores
+    attributes:
+      label: Score output
+      description: Output of `python3 quickstart/score_runs.py <set> <answers files>`, including the sha256 lines.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: answers
+    attributes:
+      label: Answers files
+      description: Attach the answers .jsonl files (one per run) so they can be re-scored.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: My adapter did not read questions.json, the reference answers or the evidence labels.
+          required: true
+        - label: I report every run I made on this set with this system version, not the best one.
+          required: true
+        - label: I did not change the conversations, the questions or the scorer.
+          required: true
