@@ -4,6 +4,8 @@
 
 > **New (December 2026): [Years Later](years-later/), a three-year memory test.** 29 synthetic customers, three years of history each (thousands of turns per customer), 1,161 questions about current values, prior values, counts and old events. Full conversations, questions, scorer and baseline scores are in [`years-later/`](years-later/). Paper: [The Evidence Was at Rank 500](https://doi.org/10.5281/zenodo.24699845). **[Run it on your own memory system](years-later/README.md#run-it-on-your-own-memory-system)** with three functions, and [submit your answers](../../issues/new?template=submit-years-later.yml) to be re-scored and listed.
 
+> **Free memory audit for the first three teams.** We run these tests against your memory system, on synthetic data only, and send a report: whether your own test set has answer-key errors, which wrong answers came from retrieval and which from answering, and what a delete actually removes. Pricing and details: [belcore.xyz/audit](https://belcore.xyz/audit) · founder@getbelcore.com
+
 Does an AI memory system remember when something was said, not just what?
 
 15 synthetic customers, 360 questions covering corrections, dates, order, counting, and questions with no answer. Predictions were recorded before each corresponding run, including the ones that turned out wrong. Raw model answers and scoring code let you re-score the results or run the same questions on your own memory system.
