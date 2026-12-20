@@ -52,6 +52,29 @@ To share a score, open a [results issue](../../issues/new?template=submit-result
 
 **Prefer that we run it for you?** Give us a test endpoint and we run the full test and send a report: scores by question type and every wrong answer grouped by cause. Details: [belcore.xyz/audit](https://belcore.xyz/audit)
 
+### One command, one page
+
+```sh
+ADAPTER=mine npx tsx quickstart/check.mts
+```
+
+This runs the 360 questions, runs the deletion check if your adapter can forget, and writes a one-page scorecard (HTML, prints on one A4 page):
+
+- **What your memory kept.** Score by question type.
+- **How the wrong answers went wrong.** Gave a different date, gave the old value, said "unknown" although the answer was in the conversation, and so on. Read from the answers only.
+- **Retrieval or answering?** Shown if your adapter returns the memory text it put in front of the model (`{ answer, shown }`). Each wrong answer is marked as "the needed text was not shown" or "it was shown and the answer was still wrong". Only true or false is kept; the text is not saved.
+- **Deletion check.** Shown if your adapter has `forget(customerId, description)`. One invented fact per customer is stored, deleted, and asked for again. It also checks that another fact survived the delete.
+
+No TypeScript needed if your system speaks HTTP:
+
+```sh
+MEMORY_URL=http://localhost:8000 ADAPTER=http npx tsx quickstart/check.mts
+```
+
+Your service answers `POST /reset`, `/ingest`, `/answer` and, optionally, `/forget`. The request bodies are in [`quickstart/adapter-http.mts`](quickstart/adapter-http.mts).
+
+**What the scorecard is not.** A self-run on public, synthetic data. It is not a certification or a security result, and it is not a comparison between products. The questions are public, so a system can be tuned to them. The deletion check reads answers only: it does not show that indexes, caches, logs or backups were cleared.
+
 The two tables measure different things. The memory comparison uses the same answer model for each store. The Belcore API test measures the production API end to end. Each score is a majority vote over three answers per question.
 
 ## Memory comparison

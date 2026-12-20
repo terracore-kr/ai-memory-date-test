@@ -20,11 +20,18 @@ export interface MemoryAdapter {
   name: string
   reset(customerId: string): Promise<void>
   ingest(customerId: string, session: Session): Promise<void>
-  answer(customerId: string, question: string): Promise<string>
+  /**
+   * Return the answer text. To get the "retrieval or answering?" section in the scorecard, return
+   * { answer, shown } instead, where `shown` is the memory text your system put in front of the model
+   * for this question. The harness only checks it for the test's marker words; it is not saved.
+   */
+  answer(customerId: string, question: string): Promise<string | { answer: string; shown?: string }>
+  /** Optional, for quickstart/delete-test.mts: delete what the customer said about `description`. */
+  forget?(customerId: string, description: string): Promise<void>
 }
 
 // ── Example adapters ────────────────────────────────────────────────────────
-// Pick one with ADAPTER=echo | full-transcript, or write your own below.
+// Pick one with ADAPTER=echo | full-transcript | http (see adapter-http.mts), or write your own below.
 
 /** Free smoke test: always answers "unknown". Checks that the harness runs. */
 const echo: MemoryAdapter = {
@@ -75,4 +82,5 @@ const fullTranscript: MemoryAdapter = {
 //   async answer(id, question) { /* retrieve + answer; return text */ return "unknown" },
 // }
 
-export const adapters: Record<string, MemoryAdapter> = { echo, "full-transcript": fullTranscript /*, mine */ }
+import { http } from "./adapter-http.mts"
+export const adapters: Record<string, MemoryAdapter> = { echo, "full-transcript": fullTranscript, http /*, mine */ }

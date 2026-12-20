@@ -36,9 +36,14 @@ for (const c of chosen) {
   await adapter.reset(c.id)
   for (const s of sessionsOf(c)) await adapter.ingest(c.id, s)
   for (const f of c.facts) for (let rep = 1; rep <= reps; rep++) {
-    let answer: string
-    try { answer = await adapter.answer(c.id, f.question) } catch (e) { answer = `ERROR ${(e as Error).message}` }
-    appendFileSync(out, JSON.stringify({ qid: f.id, customer: c.id, rep, answer }) + "\n")
+    let answer: string, evidence: boolean | undefined
+    try {
+      const r = await adapter.answer(c.id, f.question)
+      answer = typeof r === "string" ? r : r.answer
+      // Was every marker word this question needs in the text the model was shown? Only true/false is kept.
+      if (typeof r !== "string" && typeof r.shown === "string") { const s = r.shown.toLowerCase(); evidence = f.ev.every((e) => s.includes(e.marker.toLowerCase())) }
+    } catch (e) { answer = `ERROR ${(e as Error).message}` }
+    appendFileSync(out, JSON.stringify({ qid: f.id, customer: c.id, rep, answer, ...(evidence === undefined ? {} : { evidence }) }) + "\n")
   }
   console.log(`  ${c.id} ${c.name}: done`)
 }
