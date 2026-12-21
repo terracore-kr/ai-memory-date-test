@@ -73,6 +73,8 @@ MEMORY_URL=http://localhost:8000 ADAPTER=http npx tsx quickstart/check.mts
 
 Your service answers `POST /reset`, `/ingest`, `/answer` and, optionally, `/forget`. The request bodies are in [`quickstart/adapter-http.mts`](quickstart/adapter-http.mts).
 
+**Using an evaluation tool instead?** `npx tsx quickstart/export.mts` writes the 360 questions, each with its customer's full conversation history, to one JSONL file (no answer keys). Run them in the tool you already use, save one line per answer as `{"qid", "customer", "rep", "answer"}`, and score that file with `score.mts` or `report.mts`.
+
 **What the scorecard is not.** A self-run on public, synthetic data. It is not a certification or a security result, and it is not a comparison between products. The questions are public, so a system can be tuned to them. The deletion check reads answers only: it does not show that indexes, caches, logs or backups were cleared.
 
 The two tables measure different things. The memory comparison uses the same answer model for each store. The Belcore API test measures the production API end to end. Each score is a majority vote over three answers per question.
