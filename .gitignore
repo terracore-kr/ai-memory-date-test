@@ -7,3 +7,4 @@ __pycache__/
 # Quickstart scorecards and deletion-check outputs
 quickstart/answers-*-scorecard.html
 quickstart/delete-*.json
+quickstart/questions-360.jsonl

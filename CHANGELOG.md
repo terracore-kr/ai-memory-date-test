@@ -4,6 +4,7 @@ All notable changes to this repository. Newest first.
 
 ## 2026-12
 
+- **2026-12-21** Quickstart: `export.mts` writes the 360 questions with their conversation histories for use in any evaluation tool.
 - **2026-12-20** Quickstart: one command (`check.mts`) that writes a one-page scorecard, a deletion check, an HTTP adapter, and an optional split of wrong answers into retrieval and answering.
 - **2026-12-07** README: offer a free memory audit to the first three teams that run the tests.
 - **2026-12-05** Years Later: run it on your own system and submit results. Adds a three-function adapter, a dry-run mode, an offline scorer with per-file checksums, and a results submission template.
