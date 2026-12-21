@@ -4,6 +4,7 @@ All notable changes to this repository. Newest first.
 
 ## 2026-12
 
+- **2026-12-21** Deletion check: a failed request (forget or any answer after it) is now reported as inconclusive and never counted as gone. Before this fix, three failed answers after a delete could be read as a pass. Earlier deletion results are unaffected only if the run had no errors.
 - **2026-12-21** Quickstart: `export.mts` writes the 360 questions with their conversation histories for use in any evaluation tool.
 - **2026-12-20** Quickstart: one command (`check.mts`) that writes a one-page scorecard, a deletion check, an HTTP adapter, and an optional split of wrong answers into retrieval and answering.
 - **2026-12-07** README: offer a free memory audit to the first three teams that run the tests.
