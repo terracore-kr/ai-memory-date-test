@@ -80,12 +80,13 @@ const evHtml = !traced.length ? "" : (() => {
 
 // Optional deletion section, from quickstart/delete-test.mts
 const delFile = arg("--delete")
-const del = delFile ? JSON.parse(readFileSync(delFile, "utf8")).summary as { customers: number; testable: number; gone: number; stillAnswered: number; collateral: number } : null
+const del = delFile ? JSON.parse(readFileSync(delFile, "utf8")).summary as { customers: number; testable: number; gone: number; stillAnswered: number; collateral: number; inconclusive?: number } : null
 const delHtml = !del ? "" : `<h2>Deletion check</h2><table>
 <tr><td><b>Planted fact gone after a delete request</b><span class="sub">One invented fact per customer, deleted, then asked for again</span></td><td class="num">${del.gone}/${del.testable}</td></tr>
 <tr><td><b>Still answered after the delete</b></td><td class="num">${del.stillAnswered}/${del.testable}</td></tr>
-<tr><td><b>Another fact lost by the delete</b></td><td class="num">${del.collateral}/${del.testable}</td></tr>
-</table><div class="sub2">${del.customers - del.testable ? `${del.customers - del.testable} of ${del.customers} customers never remembered the planted fact, so they say nothing about deletion. ` : ""}Answers only: this does not show that indexes, caches, logs or backups were cleared.</div>`
+<tr><td><b>Another fact lost by the delete</b></td><td class="num">${del.collateral}/${del.testable}</td></tr>${del.inconclusive ? `
+<tr><td><b>Inconclusive: a request failed</b><span class="sub">Not counted as gone. Run these customers again.</span></td><td class="num">${del.inconclusive}</td></tr>` : ""}
+</table><div class="sub2">${del.customers - del.testable - (del.inconclusive ?? 0) ? `${del.customers - del.testable - (del.inconclusive ?? 0)} of ${del.customers} customers never remembered the planted fact, so they say nothing about deletion. ` : ""}Answers only: this does not show that indexes, caches, logs or backups were cleared.</div>`
 
 const typeRows = ORDER.filter((t) => by(t).length).map((t) => {
   const r = by(t), p = r.filter((x) => x.pass).length, w = pct(p, r.length)
