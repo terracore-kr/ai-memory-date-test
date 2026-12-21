@@ -93,20 +93,6 @@ The two tables measure different things. The memory comparison uses the same ans
 
 These are results from one memory build per system, with a shared answer model and these specific versions. See [trial 1 results](bench/scoreboard-v1/RESULT-memory.txt).
 
-## Belcore API
-
-| Measure | Initial trial 2 | fix2, no message timestamps | ts2, timestamps | ts3, timestamps |
-|---|---:|---:|---:|---:|
-| Overall | 287/360 | 299/360 | 312/360 | 290/360 |
-| Date said | 0/30 | 14/30 | 30/30 | 30/30 |
-| Corrected facts | 60/60 | 60/60 | 60/60 | 60/60 |
-| Days between | 0/30 | 0/30 | 16/30 | 0/30 |
-| Counting | 39/45 | 38/45 | 15/45 | 19/45 |
-
-The initial run exposed a date-handling defect in the product. Subsequent runs changed the product and reused the same synthetic test questions. The ts3 date and correction scores were high, and overall accuracy, interval arithmetic, and counting fell short of the preregistered expectations. ts3 had 0 server errors in 1,080 full-run requests. ts1 stopped at 972 recorded answers with six HTTP 502 errors. It has no final score. After reviewing ts3, we restored the production deployment used for ts2. The archived scores are unchanged.
-
-See [initial results](bench/scoreboard-v1/RESULT-product.txt), [fix2](bench/scoreboard-v1/fix2/RESULT.txt), [ts2](bench/scoreboard-v1/ts2/RESULT.txt), and [ts3](bench/scoreboard-v1/ts3/RESULT.txt). The historical ts3 result title retains an earlier version label. The [ts3 preregistration](bench/scoreboard-v1/ts3/PREREG.md) records what the final run measured.
-
 ## Moving memory (portability-v1)
 
 Does exported memory still answer correctly after it moves? We took the Mem0 and LangMem memories from trial 1 and changed none of the records. We changed only what often changes in a migration: the order the records come back in, and the timestamps exported with them. Same answer model, same 360 questions, three runs, majority vote. The move is simulated: the records were not loaded into another product.
@@ -153,6 +139,22 @@ The portable memory scorer reproduces answer scores and answer-based predictions
 - **Changes that take effect later.** "Family drivers only, starting next month": does the system answer the old value before that date and the new value after it?
 
 Each new test gets its preregistration posted here before it runs.
+
+## Record: testing our own memory API
+
+Kept as a record of how our own product was measured, broke and was fixed with this test. Our evaluations of other systems never compare it with or recommend it over them.
+
+| Measure | Initial trial 2 | fix2, no message timestamps | ts2, timestamps | ts3, timestamps |
+|---|---:|---:|---:|---:|
+| Overall | 287/360 | 299/360 | 312/360 | 290/360 |
+| Date said | 0/30 | 14/30 | 30/30 | 30/30 |
+| Corrected facts | 60/60 | 60/60 | 60/60 | 60/60 |
+| Days between | 0/30 | 0/30 | 16/30 | 0/30 |
+| Counting | 39/45 | 38/45 | 15/45 | 19/45 |
+
+The initial run exposed a date-handling defect in the product. Subsequent runs changed the product and reused the same synthetic test questions. The ts3 date and correction scores were high, and overall accuracy, interval arithmetic, and counting fell short of the preregistered expectations. ts3 had 0 server errors in 1,080 full-run requests. ts1 stopped at 972 recorded answers with six HTTP 502 errors. It has no final score. After reviewing ts3, we restored the production deployment used for ts2. The archived scores are unchanged.
+
+See [initial results](bench/scoreboard-v1/RESULT-product.txt), [fix2](bench/scoreboard-v1/fix2/RESULT.txt), [ts2](bench/scoreboard-v1/ts2/RESULT.txt), and [ts3](bench/scoreboard-v1/ts3/RESULT.txt). The historical ts3 result title retains an earlier version label. The [ts3 preregistration](bench/scoreboard-v1/ts3/PREREG.md) records what the final run measured.
 
 ## Citation
 
