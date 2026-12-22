@@ -79,39 +79,6 @@ Your service answers `POST /reset`, `/ingest`, `/answer` and, optionally, `/forg
 
 **What the scorecard is not.** A self-run on public, synthetic data. It is not a certification or a security result, and it is not a comparison between products. The questions are public, so a system can be tuned to them. The deletion check reads answers only: it does not show that indexes, caches, logs or backups were cleared.
 
-The two tables measure different things. The memory comparison uses the same answer model for each store. The Belcore API test measures the production API end to end. Each score is a majority vote over three answers per question.
-
-## Memory comparison
-
-| Measure | Mem0 OSS 2.2.1 | LangMem 0.0.30 | Date-preserving experimental store |
-|---|---:|---:|---:|
-| Overall | 292/360 | 290/360 | 329/360 |
-| Date said | 9/30 | 24/30 | 30/30 |
-| Corrected facts | 57/60 | 45/60 | 60/60 |
-| Days between | 2/30 | 6/30 | 15/30 |
-| Counting | 34/45 | 34/45 | 32/45 |
-
-These are results from one memory build per system, with a shared answer model and these specific versions. See [trial 1 results](bench/scoreboard-v1/RESULT-memory.txt).
-
-## Moving memory (portability-v1)
-
-Does exported memory still answer correctly after it moves? We took the Mem0 and LangMem memories from trial 1 and changed none of the records. We changed only what often changes in a migration: the order the records come back in, and the timestamps exported with them. Same answer model, same 360 questions, three runs, majority vote. The move is simulated: the records were not loaded into another product.
-
-| Condition | Overall | Corrected facts | Date said | Which came first |
-|---|---:|---:|---:|---:|
-| Mem0, as exported | 292/360 | 57/60 | 9/30 | 28/30 |
-| Mem0, reordered by record id | 266/360 | 40/60 | 9/30 | 21/30 |
-| Mem0, with exported `created_at` shown | 293/360 | 58/60 | 11/30 | 29/30 |
-| LangMem, as exported | 290/360 | 45/60 | 24/30 | 25/30 |
-| LangMem, reordered by record id | 267/360 | 32/60 | 11/30 | 24/30 |
-| Original conversation kept by the customer | 300/360 | 60/60 | 16/30 | 30/30 |
-
-- All 467 Mem0 records carry `created_at` 2026-11-23, the day the memory was built. None matches the day the fact was said. With those timestamps shown, 57 of 90 "when did I say this" answers gave the build day.
-- The original-conversation condition sends the same messages before and after a move. It is not perfect either: 16/30 on dates.
-- Five of eight preregistered predictions held. The three that did not are listed in the result file.
-
-See [preregistration](bench/portability-v1/PREREG.md), [result](bench/portability-v1/RESULT.txt) and [note on this copy](bench/portability-v1/NOTE.md).
-
 ## Re-score offline
 
 Use Node.js 22 or newer. These commands read saved answers and need no model credentials.
@@ -130,7 +97,7 @@ The portable memory scorer reproduces answer scores and answer-based predictions
 ## Run a new test
 
 - The [synthetic conversations](bench/scoreboard-v1/sessions.json) and questions in [dataset A–C](bench/modelswap-v2/data.mts) and [dataset D–O](bench/scale-v1/data.mts) constitute the test.
-- The [Mem0 and LangMem builder](bench/scoreboard-v1/build_tools.py) uses Python 3.10+, `mem0ai==2.2.1`, `langmem==0.0.30`, and `langchain-openai`. Run paid experiments in a fresh copy so the original artifacts are preserved. Use a dry run before making model calls. [Open-tool answer runner](bench/scoreboard-v1/run-memory.mts) accepts `--dry-run` and uses the included Mem0/LangMem frozen output. The runners use `tsx`, `js-tiktoken`, and the `ai` SDK.
+- The November trial builders and answer runners are in [`bench/scoreboard-v1/`](bench/scoreboard-v1/). Run paid experiments in a fresh copy so the original artifacts are preserved, and use `--dry-run` before making model calls. The runners use `tsx`, `js-tiktoken`, and the `ai` SDK.
 - The [initial API runner](bench/scoreboard-v1/run-product.mts) and [ts3 runner](bench/scoreboard-v1/ts3/run.mts) send the test to an API. Use your own test key through `BELCORE_API_KEY`. Historical variants document request shapes and scoring. A live API replay can measure today's deployment.
 
 ## Coming next
