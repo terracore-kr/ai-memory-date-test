@@ -12,6 +12,8 @@ Does an AI memory system remember when something was said, not just what?
 
 **Run it on your own memory system in about 10 minutes.** Write three functions, run one command. The reference full-transcript run costs about $0.71 with gpt-4.1-mini. [Jump to the steps](#test-your-own-memory-system).
 
+**Ran the test? Tell us in one line.** A score, a question that looked wrong, or "it broke at step 2" all help. You don't need to share your answer file or name your system. [Open an issue](https://github.com/terracore-kr/ai-memory-date-test/issues/new) (public) or email founder@getbelcore.com. We won't publish anything you email without your permission. To be listed in the results table, send your raw answers as described below.
+
 **How we check.** The method behind this test, written so anyone can repeat it: [METHOD.md](METHOD.md) (AI Memory Check Method, version 1).
 
 **What this is not.** It is not a ranking of memory products. It is not an independent evaluation: the test was written and run by the Belcore team, and Belcore is one of the systems tested. A passing score is not a security or compliance result.
