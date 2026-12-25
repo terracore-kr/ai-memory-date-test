@@ -1,0 +1,13 @@
+# AI Memory Date Test in promptfoo. Reference setting: the whole conversation history in the prompt.
+#   npx promptfoo@latest eval            # 360 questions
+#   npx promptfoo@latest eval --filter-first-n 24   # first customer only
+description: AI Memory Date Test (360 questions, rule-based scoring, no judge model)
+prompts:
+  - file://prompt.json
+providers:
+  - openai:chat:gpt-4.1-mini   # replace with your model, or an HTTP provider that calls your memory system
+defaultTest:
+  assert:
+    - type: python
+      value: file://grade_assert.py
+tests: file://tests-360.jsonl
