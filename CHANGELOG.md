@@ -4,6 +4,7 @@ All notable changes to this repository. Newest first.
 
 ## 2026-12
 
+- **2026-12-26** Added the date test as an [Inspect task](inspect/) and a [promptfoo config](promptfoo/), and published the questions as a [Hugging Face dataset](https://huggingface.co/datasets/belcore/ai-memory-date-test).
 - **2026-12-21** README: moved our own memory API results to a record section near the end; the test and outside results come first.
 - **2026-12-21** Added [METHOD.md](METHOD.md), the AI Memory Check Method version 1: test data, running, scoring, the deletion check, cost and what every result must state.
 - **2026-12-21** Deletion check: a failed request (forget or any answer after it) is now reported as inconclusive and never counted as gone. Before this fix, three failed answers after a delete could be read as a pass. Earlier deletion results are unaffected only if the run had no errors.

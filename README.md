@@ -54,6 +54,14 @@ The scorer prints the three counting questions separately. Two of them ("how man
 
 To share a score, open a [results issue](../../issues/new?template=submit-results.yml). Please do not rerun until you get a better number.
 
+**Already use an evaluation tool?** The same 360 questions and scoring rules are available as:
+
+- [Inspect](inspect/): `inspect eval date_test.py`
+- [promptfoo](promptfoo/): `npx promptfoo@latest eval`
+- [Hugging Face dataset](https://huggingface.co/datasets/belcore/ai-memory-date-test): questions, dated sessions and a Python grader
+
+The Inspect and promptfoo versions put the whole history in the prompt and ask each question once, so as shipped they test a model rather than a memory system, and their scores are not directly comparable with the three-run majority score above. Each folder explains how to connect a memory system.
+
 **Prefer that we run it for you?** Give us a test endpoint and we run the full test and send a report: scores by question type and every wrong answer grouped by cause. Details: [belcore.xyz/audit](https://belcore.xyz/audit)
 
 ### One command, one page
